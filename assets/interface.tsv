@@ -1,0 +1,743 @@
+en	zh-CN	ja	ko	es	fr	pt-BR	ru	ar
+API token	API 令牌	API トークン	API 토큰	Token de API	Jeton d’API	Token da API	Токен API	رمز API
+About	关于	アプリ情報	정보	Acerca de	À propos	Sobre	О приложении	حول
+Account Usage	账户用量	アカウントの使用量	계정 사용량	Uso de la cuenta	Utilisation du compte	Uso da conta	Использование аккаунта	استخدام الحساب
+Account limits	账户限额	アカウントの制限	계정 한도	Límites de cuenta	Quotas du compte	Limites da conta	Лимиты аккаунта	حدود الحساب
+Account limits and provider availability.	账户限额和提供方可用性。	アカウントの上限とプロバイダーの稼働状況。	계정 한도 및 제공업체 가용성입니다.	Límites de cuenta y disponibilidad de proveedores.	Limites du compte et disponibilité des fournisseurs.	Limites da conta e disponibilidade dos provedores.	Лимиты аккаунта и доступность провайдеров.	حدود الحساب وتوفر مقدمي الخدمة.
+Add channel	添加 Channel	チャンネルを追加	채널 추가	Añadir canal	Ajouter un canal	Adicionar canal	Добавить канал	إضافة قناة
+Add file or selected lines to chat	将文件或所选行添加到对话	ファイルまたは選択した行をチャットに追加	파일 또는 선택한 줄을 채팅에 추가	Añadir archivo o líneas seleccionadas al chat	Joindre le fichier ou les lignes sélectionnées à la discussion	Adicionar arquivo ou linhas selecionadas ao chat	Добавить файл или выделенные строки в чат	إضافة الملف أو الأسطر المحددة إلى المحادثة
+Add project	添加项目	プロジェクトを追加	프로젝트 추가	Añadir proyecto	Ajouter un projet	Adicionar projeto	Добавить проект	إضافة مشروع
+Add repository	添加仓库	リポジトリを追加	저장소 추가	Añadir repositorio	Ajouter un dépôt	Adicionar repositório	Добавить репозиторий	إضافة مستودع
+Add review comment	添加审查评论	レビューコメントを追加	리뷰 댓글 추가	Agregar comentario de revisión	Ajouter un commentaire	Adicionar comentário de revisão	Добавить комментарий к ревью	إضافة تعليق المراجعة
+Add saved file to chat · excludes unsaved edits	将已保存的文件添加到对话，不包含未保存的更改	保存済みの内容をチャットに追加（未保存の変更を除く）	저장된 파일만 채팅에 추가 · 저장하지 않은 편집 제외	Añadir la versión guardada al chat sin los cambios pendientes	Joindre le fichier sans les modifications non enregistrées	Adicionar ao chat a versão salva, sem as alterações pendentes	Добавить в чат сохранённый файл без несохранённых правок	إضافة الملف المحفوظ إلى المحادثة دون التعديلات غير المحفوظة
+Add script	添加脚本	スクリプトを追加	스크립트 추가	Agregar script	Ajouter un script	Adicionar script	Добавить скрипт	إضافة البرنامج النصي
+Add to chat	添加到聊天	チャットに追加	채팅에 추가	Añadir al chat	Ajouter au chat	Adicionar ao chat	Добавить в чат	إضافة إلى الدردشة
+Add your first project	添加首个项目	最初のプロジェクトを追加	첫 프로젝트 추가	Añade tu primer proyecto	Ajoutez votre premier projet	Adicione seu primeiro projeto	Добавьте первый проект	أضف مشروعك الأول
+Adding project	正在添加项目	プロジェクトを追加中	프로젝트 추가 중	Añadiendo proyecto	Ajout du projet	Adicionando projeto	Добавление проекта	جارٍ إضافة المشروع
+Agent	Agent	エージェント	에이전트	Agente	Agent	Agente	Агент	الوكيل
+Agent account usage	智能体账户用量	エージェントのアカウント使用量	에이전트 계정 사용량	Uso de la cuenta del agente	Consommation du compte de l’agent	Uso da conta do agente	Расход аккаунта агента	استخدام حساب الوكيل
+Agent archived	已归档 Agent	エージェントをアーカイブしました	에이전트 보관됨	Agente archivado	Agent archivé	Agente arquivado	Агент в архиве	تمت أرشفة الوكيل
+Agent configuration	Agent 配置	エージェント設定	에이전트 설정	Configuración del agente	Configuration de l’agent	Configuração do agente	Настройка агента	إعداد الوكيل
+Agent finished	Agent 已完成	エージェントが完了	에이전트 완료	Agente terminado	Agent terminé	Agente concluído	Агент завершил работу	انتهى الوكيل
+Agent name	Agent 名称	エージェント名	에이전트 이름	Nombre del agente	Nom de l’agent	Nome do agente	Имя агента	اسم الوكيل
+Agent options	Agent 选项	エージェントのオプション	에이전트 옵션	Opciones del agente	Options de l’agent	Opções do agente	Параметры агента	خيارات الوكيل
+Agent profiles	智能体配置	エージェントプロファイル	에이전트 프로필	Perfiles de agente	Profils d'agent	Perfis de agente	Профили агентов	ملفات تعريف الوكيل
+Agent skills	全部技能	すべてのスキル	모든 스킬	Todas las habilidades	Toutes les compétences	Todas as skills	Все навыки	كل المهارات
+Agents	Agent	エージェント	에이전트	Agentes	Agents	Agentes	Агенты	الوكلاء
+Ait	Ait	Ait	Ait	Ait	Ait	Ait	Ait	Ait
+Ait history	Ait 历史记录	Ait の履歴	Ait 기록	Historial de Ait	Historique Ait	Histórico do Ait	История Ait	سجل Ait
+All changes	所有更改	すべての変更	모든 변경 사항	Todos los cambios	Toutes les modifications	Todas as alterações	Все изменения	كل التغييرات
+All labels	所有标签	すべてのラベル	모든 레이블	Todas las etiquetas	Toutes les étiquettes	Todas as etiquetas	Все метки	كل التسميات
+All messages	全部消息	All messages	All messages	All messages	All messages	All messages	All messages	All messages
+All projects	所有项目	すべてのプロジェクト	모든 프로젝트	Todos los proyectos	Tous les projets	Todos os projetos	Все проекты	كل المشاريع
+All shortcuts	所有快捷键	すべてのショートカット	모든 단축키	Todos los atajos	Tous les raccourcis	Todos os atalhos	Все сочетания клавиш	جميع الاختصارات
+All skills	全部技能	すべてのスキル	모든 스킬	Todas las habilidades	Toutes les compétences	Todas as skills	Все навыки	كل المهارات
+All tasks complete	所有任务已完成	すべてのタスクが完了	모든 작업 완료	Todas las tareas terminadas	Toutes les tâches terminées	Todas as tarefas concluídas	Все задачи выполнены	اكتملت جميع المهام
+Allow file changes?	允许更改文件吗？	ファイルの変更を許可しますか？	파일 변경을 허용할까요?	¿Permitir cambios en los archivos?	Autoriser les modifications de fichiers ?	Permitir alterações nos arquivos?	Разрешить изменение файлов?	السماح بتغيير الملفات؟
+Allow once	仅允许一次	今回のみ許可	한 번 허용	Permitir una vez	Autoriser une fois	Permitir uma vez	Разрешить один раз	السماح مرة واحدة
+Allowed senders	允许的发送者	許可する送信者	허용된 발신자	Remitentes permitidos	Expéditeurs autorisés	Remetentes permitidos	Разрешённые отправители	المرسلون المسموح لهم
+Answer	回答	回答	답변	Respuesta	Réponse	Resposta	Ответ	إجابة
+Answer…	回答…	回答…	답변…	Respuesta…	Réponse…	Resposta…	Ответ…	إجابة…
+App ID and secret	应用 ID 和密钥	アプリ ID とシークレット	앱 ID 및 비밀번호	ID y secreto de aplicación	Identifiant et secret de l’application	ID e segredo do aplicativo	ID и секрет приложения	معرّف التطبيق وسرّه
+App settings	应用设置	アプリ設定	앱 설정	Configuración de la aplicación	Paramètres de l’application	Configurações do aplicativo	Настройки приложения	إعدادات التطبيق
+Appearance	外观	外観	모양	Apariencia	Apparence	Aparência	Оформление	مظهر
+Apply	应用	適用	적용	Aplicar	Appliquer	Aplicar	Применить	تطبيق
+Approval requested	请求批准	承認が必要です	승인 요청	Se solicita aprobación	Approbation demandée	Aprovação solicitada	Требуется подтверждение	مطلوب موافقة
+Archive	归档	アーカイブ	보관	Archivar	Archiver	Arquivar	Архивировать	أرشفة
+Archive Workspace…	归档工作区…	ワークスペースをアーカイブ…	워크스페이스 보관…	Archivar espacio de trabajo…	Archiver l’espace de travail…	Arquivar workspace…	Архивировать рабочее пространство…	أرشفة مساحة العمل…
+Archive agent	归档 Agent	エージェントをアーカイブ	에이전트 보관	Archivar agente	Archiver l’agent	Arquivar agente	Архивировать агента	أرشفة الوكيل
+Archive workspace	归档工作区	ワークスペースをアーカイブ	워크스페이스 보관	Archivar espacio de trabajo	Archiver l’espace de travail	Arquivar workspace	Архивировать рабочее пространство	أرشفة مساحة العمل
+Archive workspaces after merge	归档已合并 PR 的工作区	マージ済みの PR のワークスペースをアーカイブ	병합된 PR 워크스페이스 보관	Archivar espacios de trabajo con PR fusionada	Archiver les espaces de travail dont la PR est fusionnée	Arquivar workspaces com PR mesclado	Архивировать рабочие пространства с merged PR	أرشفة مساحات العمل ذات طلبات السحب المدمجة
+Archived	已归档	アーカイブ済み	보관됨	Archivado	Archivé	Arquivado	В архиве	مؤرشف
+Archiving agent	正在归档 Agent	エージェントをアーカイブ中	에이전트 보관 중	Archivando agente	Archivage de l'agent	Arquivando agente	Агент перемещается в архив	جارٍ أرشفة الوكيل
+Arguments	参数	引数	인수	Argumentos	Arguments	Argumentos	Аргументы	الوسيطات
+Ask	询问	確認する	물어보기	Preguntar	Demander	Perguntar	Спрашивать	السؤال في كل مرة
+Ask a side question	顺便问一个问题	サイド質問を入力	사이드 질문하기	Haz una pregunta lateral	Poser une question secondaire	Faça uma pergunta paralela	Задайте дополнительный вопрос	اطرح سؤالًا جانبيًا
+Ask anything, or describe a task…	提出问题，或描述一项任务…	質問やタスクの内容を入力…	질문이나 작업 내용을 입력하세요…	Haz una pregunta o describe una tarea…	Posez une question ou décrivez une tâche…	Faça uma pergunta ou descreva uma tarefa…	Задайте вопрос или опишите задачу…	اطرح سؤالًا أو صِف مهمة…
+Assistant	助手	アシスタント	어시스턴트	Asistente	Assistant	Assistente	Ассистент	المساعد
+Attach	附加	添付	첨부	Adjuntar	Joindre	Anexar	Прикрепить	إرفاق
+Attach files or images	附加文件或图片	ファイルや画像を添付	파일 또는 이미지 첨부	Adjuntar archivos o imágenes	Joindre des fichiers ou des images	Anexar arquivos ou imagens	Прикрепить файлы или изображения	إرفاق ملفات أو صور
+Automatic	自动	自動	자동	Automático	Automatique	Automático	Автоматически	تلقائي
+Available	可用	利用可能	사용 가능	Disponible	Disponible	Disponível	Доступен	متاح
+Awaiting input	等待输入	入力待ち	입력 대기	Esperando respuesta	En attente de réponse	Aguardando resposta	Ожидает ввода	بانتظار الإدخال
+BTW	旁支问答	サイド質問	사이드 질문	Pregunta lateral	Question secondaire	Pergunta paralela	Дополнительный вопрос	سؤال جانبي
+Back	返回	戻る	뒤로	Atrás	Retour	Voltar	Назад	رجوع
+Background agent notifications	后台 Agent 通知	バックグラウンドエージェントの通知	백그라운드 에이전트 알림	Avisos de agentes en segundo plano	Notifications des agents en arrière-plan	Avisos de agentes em segundo plano	Уведомления фоновых агентов	إشعارات الوكلاء في الخلفية
+Base	基准	ベース	기준	base	base	base	базовая ветка	قاعدة
+Base branch	基础分支	ベースブランチ	기준 브랜치	Rama base	Branche de base	Branch base	Базовая ветка	الفرع الأساسي
+Binary file	二进制文件	バイナリファイル	바이너리 파일	Archivo binario	Fichier binaire	Arquivo binário	Бинарный файл	ملف ثنائي
+Blocked	已阻塞	ブロック中	차단됨	Bloqueado	Bloqué	Bloqueada	Заблокирована	محظور
+Branch	分支	ブランチ	브랜치	Rama	Branche	Branch	Ветка	الفرع
+Branch name	分支名称	ブランチ名	브랜치 이름	Nombre de rama	Nom de branche	Nome da branch	Имя ветки	اسم الفرع
+Browse active and archived sessions on this host.	浏览此主机上的活跃和已归档会话。	このホストの進行中およびアーカイブ済みのセッションを表示します。	이 호스트에서 활성 및 보관된 세션을 봅니다.	Consulta las sesiones activas y archivadas de este host.	Parcourez les sessions actives et archivées de cet hôte.	Veja sessões ativas e arquivadas neste host.	Активные и архивные сеансы на этом хосте.	تصفّح الجلسات النشطة والمؤرشفة على هذا المضيف.
+Browser	浏览器	ブラウザー	브라우저	Navegador	Navigateur	Navegador	Браузер	المتصفح
+Build	构建	ビルド	빌드	Construir	Build	Build	Сборка	بناء
+By day	按天	日別	일별	Por día	Par jour	Por dia	По дням	حسب اليوم
+By model	按模型	モデル別	모델별	Por modelo	Par modèle	Por modelo	По моделям	حسب النموذج
+By outcome	按结果	結果別	결과별	Por resultado	Par résultat	Por resultado	По результату	حسب النتيجة
+By provider	按提供方	プロバイダー別	제공자별	Por proveedor	Par fournisseur	Por provedor	По провайдерам	حسب المزوّد
+By source	按来源	呼び出し元別	호출 소스별	Por origen	Par source	Por origem	По источнику	حسب المصدر
+Calls	调用	呼び出し	호출	Llamadas	Appels	Chamadas	Вызовы	الاستدعاءات
+Cancel	取消	キャンセル	취소	Cancelar	Annuler	Cancelar	Отмена	إلغاء
+Cancel turn	取消本次执行	ターンをキャンセル	턴 취소	Cancelar turno	Annuler le tour	Cancelar turno	Отменить ход	إلغاء الدور
+Change project	更换项目	プロジェクトを変更	프로젝트 변경	Cambiar proyecto	Changer de projet	Alterar projeto	Сменить проект	تغيير المشروع
+Changed files	更改的文件	変更したファイル	변경된 파일	Archivos modificados	Fichiers modifiés	Arquivos alterados	Изменённые файлы	الملفات التي تغيرت
+Changes	更改	変更	변경 사항	Cambios	Modifications	Alterações	Изменения	التغييرات
+Channels	外部 Channel	チャンネル	채널	Canales	Canaux	Canais	Каналы	القنوات
+Chat text size	聊天字号	チャットの文字サイズ	채팅 글자 크기	Tamaño del texto del chat	Taille du texte du chat	Tamanho do texto do chat	Размер текста в чате	حجم نص المحادثة
+Check exact branch name	检查完整分支名称	ブランチ名の完全一致を確認	정확한 브랜치 이름 확인	Comprobar el nombre exacto de la rama	Vérifier le nom exact de la branche	Verificar o nome exato da branch	Проверить точное имя ветки	تحقق من الاسم الدقيق للفرع
+Check out	检出	チェックアウト	체크아웃	Cambiar	Basculer	Fazer checkout	Переключиться	انتقال
+Check out a branch	检出分支	ブランチをチェックアウト	브랜치 체크아웃	Cambiar a una rama	Basculer sur une branche	Fazer checkout de uma branch	Переключиться на ветку	الانتقال إلى فرع
+Check out a pull or merge request	检出拉取或合并请求	プルリクエストやマージリクエストをチェックアウト	풀 또는 병합 요청 체크아웃	Abrir solicitud de cambios o fusión	Ouvrir une demande de fusion	Abrir solicitação de pull ou merge	Открыть запрос на слияние	فتح طلب سحب أو دمج
+Check status	检查状态	状態を確認	상태 확인	Comprobar estado	Vérifier l’état	Verificar status	Проверить состояние	التحقق من الحالة
+Checking	正在检查	確認中	확인 중	Comprobando	Vérification	Verificando	Проверка	جارٍ التحقق
+Checking files…	正在检查文件…	ファイルを確認中…	파일 확인 중…	Comprobando archivos…	Vérification des fichiers…	Verificando arquivos…	Проверка файлов…	جارٍ فحص الملفات…
+Checking out files	正在检出文件	ファイルをチェックアウト中	파일 체크아웃 중	Extrayendo archivos	Récupération des fichiers	Verificando arquivos	Извлечение файлов	جارٍ استخراج الملفات
+Checking…	正在检查…	確認中…	확인 중…	Comprobando…	Vérification…	Verificando…	Проверка…	جارٍ التحقق…
+Checks	检查	チェック	검사	Comprobaciones	Vérifications	Verificações	Проверки	الفحوصات
+Choose PEM file	选择 PEM 文件	PEM ファイルを選択	PEM 파일 선택	Elegir archivo PEM	Choisir un fichier PEM	Escolher arquivo PEM	Выбрать файл PEM	اختيار ملف PEM
+Choose a folder to start a workspace and run your first agent.	选择文件夹以创建工作区并启动首个 Agent。	フォルダを選び、ワークスペースを作成して最初のエージェントを起動しましょう。	폴더를 선택해 작업 공간을 만들고 첫 에이전트를 실행하세요.	Elige una carpeta para crear un espacio de trabajo y ejecutar tu primer agente.	Choisissez un dossier pour créer un espace de travail et lancer votre premier agent.	Escolha uma pasta para criar um espaço de trabalho e iniciar seu primeiro agente.	Выберите папку, чтобы создать рабочее пространство и запустить первого агента.	اختر مجلدًا لإنشاء مساحة عمل وتشغيل وكيلك الأول.
+Choose a model	选择模型	モデルを選択	모델 선택	Elegir modelo	Choisir un modèle	Escolher modelo	Выбрать модель	اختيار نموذج
+Choose another model	选择其他模型	別のモデルを選択	다른 모델 선택	Elegir otro modelo	Choisir un autre modèle	Escolher outro modelo	Выбрать другую модель	اختيار نموذج آخر
+Choose project	选择项目	プロジェクトを選択	프로젝트 선택	Elegir proyecto	Choisir le projet	Escolher projeto	Выбрать проект	اختيار مشروع
+Choose skills	选择技能	スキルを選択	스킬 선택	Elegir habilidades	Choisir les compétences	Escolher skills	Выбрать навыки	اختيار المهارات
+Clear filters	清除筛选	フィルターをクリア	필터 지우기	Borrar filtros	Effacer les filtres	Limpar filtros	Очистить фильтры	مسح عوامل التصفية
+Clear saved memory	清空已保存的记忆	保存済みのメモリを消去	저장된 메모리 지우기	Borrar memoria guardada	Effacer la mémoire enregistrée	Limpar memória salva	Очистить сохранённую память	مسح الذاكرة المحفوظة
+Clear search	清除搜索	検索をクリア	검색 지우기	Borrar búsqueda	Effacer la recherche	Limpar busca	Очистить поиск	مسح البحث
+Clone from GitHub	从 GitHub 克隆	GitHub からクローン	GitHub에서 복제	Clonar desde GitHub	Cloner depuis GitHub	Clonar do GitHub	Клонировать из GitHub	الاستنساخ من GitHub
+Close	关闭	閉じる	닫기	Cerrar	Fermer	Fechar	Закрыть	إغلاق
+Close Tab	关闭标签页	タブを閉じる	탭 닫기	Cerrar pestaña	Fermer l’onglet	Fechar aba	Закрыть вкладку	إغلاق علامة التبويب
+Close Window	关闭窗口	ウィンドウを閉じる	창 닫기	Cerrar ventana	Fermer la fenêtre	Fechar janela	Закрыть окно	إغلاق النافذة
+Close details	关闭任务详情	詳細を閉じる	세부 정보 닫기	Cerrar detalles	Fermer les détails	Fechar detalhes	Закрыть сведения	إغلاق التفاصيل
+Close split pane	关闭拆分窗格	分割ペインを閉じる	분할 창 닫기	Cerrar panel dividido	Fermer le volet divisé	Fechar painel dividido	Закрыть разделённую панель	إغلاق الجزء المنقسم
+Close tab	关闭标签页	タブを閉じる	탭 닫기	Cerrar pestaña	Fermer l’onglet	Fechar aba	Закрыть вкладку	إغلاق علامة التبويب
+Close window	关闭窗口	ウィンドウを閉じる	창 닫기	Cerrar ventana	Fermer la fenêtre	Fechar janela	Закрыть окно	إغلاق النافذة
+Closed	已关闭	クローズ	닫힘	Cerrada	Fermée	Fechado	Закрыт	مغلق
+Code font	代码字体	コードフォント	코드 글꼴	Fuente de código	Police de code	Fonte de código	Шрифт кода	خط الكود
+Code size	代码字号	コードサイズ	코드 크기	Tamaño del código	Taille du code	Tamanho do código	Размер кода	حجم الكود
+Collapse folders	折叠文件夹	フォルダを折りたたむ	폴더 접기	Contraer carpetas	Réduire les dossiers	Recolher pastas	Свернуть папки	طي المجلدات
+Collecting samples…	正在积累采样…	サンプルを収集中…	샘플 수집 중…	Recopilando muestras…	Collecte des échantillons…	Coletando amostras…	Сбор образцов…	جارٍ جمع العينات…
+Command	命令	コマンド	명령	Comando	Commande	Comando	Команда	الأمر
+Command Palette…	命令面板…	コマンドパレット…	명령 팔레트…	Paleta de comandos…	Palette de commandes…	Paleta de comandos…	Палитра команд…	لوحة الأوامر…
+Command palette	命令面板	コマンドパレット	명령 팔레트	Paleta de comandos	Palette de commandes	Paleta de comandos	Палитра команд	لوحة الأوامر
+Commands and skills	命令与技能	コマンドとスキル	명령 및 스킬	Comandos y habilidades	Commandes et compétences	Comandos e habilidades	Команды и навыки	الأوامر والمهارات
+Commit	提交工作区	コミット	커밋	Confirmar	Valider	Commit	Создать коммит	التزام
+Commits	提交	コミット	커밋	Commits	Commits	Commits	Коммиты	الإيداعات
+Committed	已提交	コミット済み	커밋됨	Confirmados	Validées	Com commit	С коммитом	مثبّتة
+Commit…	提交工作区…	コミット…	커밋…	Confirmar…	Valider…	Commit…	Создать коммит…	التزام…
+Compare changes	比较更改	変更を比較	변경 사항 비교	Comparar cambios	Comparer les modifications	Comparar alterações	Сравнить изменения	مقارنة التغييرات
+Compressing objects	正在压缩对象	オブジェクトを圧縮中	개체 압축 중	Comprimiendo objetos	Compression des objets	Comprimindo objetos	Сжатие объектов	جارٍ ضغط العناصر
+Configure agent	配置 Agent	エージェントを設定	에이전트 구성	Configurar agente	Configurer l’agent	Configurar agente	Настроить агента	إعداد الوكيل
+Connect	连接	接続	연결	Conectar	Connecter	Conectar	Подключиться	اتصال
+Configured host	已配置的主机	設定済みのホスト	설정된 호스트	Host configurado	Hôte configuré	Host configurado	Настроенный хост	المضيف المُعدّ
+Connect over SSH	通过 SSH 连接	SSH で接続	SSH로 연결	Conectar por SSH	Connexion via SSH	Conectar por SSH	Подключиться по SSH	اتصل عبر SSH
+Connect to a computer running Ait.	连接到运行 Ait 的计算机。	Ait を実行中のコンピュータに接続してください。	Ait가 실행 중인 컴퓨터에 연결하세요.	Conéctate a un equipo que ejecute Ait.	Connectez-vous à un ordinateur exécutant Ait.	Conecte-se a um computador com o Ait em execução.	Подключитесь к компьютеру с запущенным Ait.	اتصل بجهاز كمبيوتر يشغّل Ait.
+Connect to another computer through your Ait account.	通过 Ait 账户连接到另一台计算机。	Ait アカウントを使って別のコンピュータに接続します。	Ait 계정으로 다른 컴퓨터에 연결합니다.	Conéctate a otro equipo con tu cuenta de Ait.	Connectez-vous à un autre ordinateur avec votre compte Ait.	Conecte-se a outro computador com sua conta Ait.	Подключитесь к другому компьютеру через аккаунт Ait.	اتصل بجهاز آخر عبر حساب Ait.
+Connect to host	连接主机	ホストに接続	호스트에 연결	Conectar al host	Se connecter à l’hôte	Conectar ao host	Подключиться к хосту	الاتصال بمضيف
+Connected	已连接	接続済み	연결됨	Conectado	Connecté	Conectado	Подключён	متصلة
+Connected host	已连接主机	接続中のホスト	연결된 호스트	Host conectado	Hôte connecté	Host conectado	Подключённый хост	المضيف المتصل
+Connecting	正在连接	接続中	연결 중	Conectando	Connexion	Conectando	Подключение	جارٍ الاتصال
+Connecting to Ait…	正在连接 Ait…	Ait に接続中…	Ait에 연결 중…	Conectando a Ait…	Connexion à Ait…	Conectando ao Ait…	Подключение к Ait…	جارٍ الاتصال بـ Ait…
+Connecting…	正在连接…	接続中…	연결 중…	Conectando…	Connexion…	Conectando…	Подключение…	جارٍ الاتصال…
+Connection failed	连接失败	接続に失敗しました	연결 실패	La conexión falló	La connexion a échoué	Falha na conexão	Соединение не удалось	فشل الاتصال
+Connect…	连接…	接続…	연결…	Conectar…	Connecter…	Conectar…	Подключиться…	اتصال…
+Continue	继续	続行	계속	Continuar	Continuer	Continuar	Продолжить	متابعة
+Conversation and files	对话和文件	会話とファイル	대화 및 파일	Conversación y archivos	Conversation et fichiers	Conversa e arquivos	Диалог и файлы	المحادثة والملفات
+Conversation only	仅对话	会話のみ	대화만	Solo conversación	Conversation uniquement	Somente conversa	Только диалог	المحادثة فقط
+Copy	复制	コピー	복사	Copiar	Copier	Copiar	Копировать	نسخ
+Copy URL	复制 URL	URLをコピー	URL 복사	Copiar URL	Copier l’URL	Copiar URL	Скопировать URL	نسخ الرابط
+Copy address	复制地址	アドレスをコピー	주소 복사	Copiar dirección	Copier l’adresse	Copiar endereço	Скопировать адрес	نسخ العنوان
+Copy agent ID	复制 Agent ID	エージェントIDをコピー	에이전트 ID 복사	Copiar ID del agente	Copier l'identifiant de l'agent	Copiar ID do agente	Скопировать идентификатор агента	نسخ معرف الوكيل
+Copy agent link	复制 Agent 链接	エージェントリンクをコピー	에이전트 링크 복사	Copiar enlace de agente	Copier le lien de l’agent	Copiar link do agente	Копировать ссылку на агента	نسخ رابط الوكيل
+Copy contents	复制内容	内容をコピー	내용 복사	Copiar contenido	Copier le contenu	Copiar conteúdo	Скопировать содержимое	نسخ المحتوى
+Copy details	复制详情	詳細をコピー	세부 정보 복사	Copiar detalles	Copier les détails	Copiar detalhes	Копировать сведения	نسخ التفاصيل
+Copy full path	复制完整路径	フルパスをコピー	전체 경로 복사	Copiar ruta completa	Copier le chemin complet	Copiar caminho completo	Скопировать полный путь	نسخ المسار الكامل
+Copy message	复制消息	メッセージをコピー	메시지 복사	Copiar mensaje	Copier le message	Copiar mensagem	Копировать сообщение	انسخ الرسالة
+Copy patch	复制补丁	パッチをコピー	패치 복사	Copiar parche	Copier le correctif	Copiar patch	Скопировать патч	نسخ التصحيح
+Copy path	复制路径	パスをコピー	경로 복사	Copiar ruta	Copier le chemin	Copiar caminho	Копировать путь	نسخ المسار
+Copy relative path	复制相对路径	相対パスをコピー	상대 경로 복사	Copiar ruta relativa	Copier le chemin relatif	Copiar caminho relativo	Копировать относительный путь	نسخ المسار النسبي
+Copy secret	复制密钥	シークレットをコピー	시크릿 복사	Copiar secreto	Copier le secret	Copiar segredo	Скопировать секрет	نسخ السر
+Copy session ID	复制会话 ID	セッション ID をコピー	세션 ID 복사	Copiar ID de sesión	Copier l’ID de session	Copiar ID da sessão	Скопировать ID сессии	نسخ معرّف الجلسة
+Cost (USD)	费用 (USD)	費用 (USD)	비용 (USD)	Coste (USD)	Coût (USD)	Custo (USD)	Сумма (USD)	التكلفة (USD)
+Counting objects	正在统计对象	オブジェクトを数えています	개체 수 계산 중	Contando objetos	Comptage des objets	Contando objetos	Подсчёт объектов	جارٍ عدّ العناصر
+Create	创建	作成	생성	Crear	Créer	Criar	Создать	إنشاء
+Create and send	创建并发送	作成して送信	만들고 전송	Crear y enviar	Créer et envoyer	Criar e enviar	Создать и отправить	إنشاء وإرسال
+Create folder	创建文件夹	フォルダを作成	폴더 만들기	Crear carpeta	Créer un dossier	Criar pasta	Создать папку	إنشاء مجلد
+Create label	新建标签	ラベルを作成	레이블 만들기	Crear etiqueta	Créer une étiquette	Criar etiqueta	Создать метку	إنشاء تسمية
+Create project folder	创建项目文件夹	プロジェクトフォルダを作成	프로젝트 폴더 만들기	Crear carpeta del proyecto	Créer un dossier de projet	Criar pasta de projeto	Создать папку проекта	إنشاء مجلد مشروع
+Create webhook	创建 Webhook	Webhook を作成	Webhook 만들기	Crear webhook	Créer un webhook	Criar webhook	Создать webhook	إنشاء webhook
+Creating	创建中	作成中	만드는 중	Creando	Création	Criando	Создание	جارٍ الإنشاء
+Custom system prompt	自定义系统提示词	カスタムシステムプロンプト	사용자 정의 시스템 프롬프트	Instrucción de sistema personalizada	Consigne système personnalisée	Prompt de sistema personalizado	Свой системный запрос	تعليمات نظام مخصصة
+Customize this desktop and manage the connected host.	自定义桌面应用并管理已连接的主机。	デスクトップアプリをカスタマイズし、接続中のホストを管理します。	데스크톱 앱을 설정하고 연결된 호스트를 관리합니다.	Personaliza esta aplicación y administra el host conectado.	Personnalisez l’application et gérez l’hôte connecté.	Personalize o aplicativo e gerencie o host conectado.	Настройте приложение и подключённый хост.	خصّص تطبيق سطح المكتب وأدِر المضيف المتصل.
+Customize…	自定义…	カスタマイズ…	사용자 지정…	Personalizar…	Personnaliser…	Personalizar…	Настроить…	تخصيص…
+Cut	剪切	カット	잘라내기	Cortar	Couper	Recortar	Вырезать	قص
+Cycle Theme	循环切换主题	テーマを順に切り替え	테마 순환	Alternar tema	Parcourir les thèmes	Alternar tema	Переключить тему	التبديل بين السمات
+Cycle theme	循环切换主题	テーマを順に切り替え	테마 순환	Alternar tema	Parcourir les thèmes	Alternar tema	Переключить тему	التبديل بين السمات
+Daemon	守护进程	デーモン	데몬	Daemon	Daemon	Daemon	Демон	البرنامج الخفي
+Daemon listen settings…	守护进程监听设置…	デーモンの待ち受け設定…	데몬 수신 설정…	Ajustes de escucha del daemon…	Paramètres d’écoute du service…	Ajustes de escuta do daemon…	Настройки порта службы…	إعدادات استماع الخدمة…
+Dark	深色	ダーク	다크	Oscuro	Sombre	Escuro	Тёмная	داكن
+Day (UTC)	日期 (UTC)	日付 (UTC)	날짜 (UTC)	Día (UTC)	Jour (UTC)	Dia (UTC)	Дата (UTC)	اليوم (UTC)
+Decline	拒绝	拒否	거부	Rechazar	Refuser	Recusar	Отклонить	رفض
+Default	默认	既定	기본값	Predeterminado	Par défaut	Padrão	По умолчанию	افتراضي
+Default Permissions	默认权限	デフォルト権限	기본 권한	Permisos predeterminados	Autorisations par défaut	Permissões padrão	Разрешения по умолчанию	الأذونات الافتراضية
+Delete	删除	削除	삭제	Eliminar	Supprimer	Excluir	Удалить	حذف
+Desktop	桌面端	デスクトップ	데스크톱	Escritorio	Bureau	Desktop	Настольное приложение	سطح المكتب
+Desktop notifications	桌面通知	デスクトップ通知	데스크톱 알림	Notificaciones de escritorio	Notifications de bureau	Notificações da área de trabalho	Уведомления на рабочем столе	إشعارات سطح المكتب
+Details…	详情…	詳細…	세부…	Detalles…	Détails…	Detalhes…	Подробности…	التفاصيل…
+Dictation and voice	听写和语音	音声入力と通話	받아쓰기 및 음성	Dictado y voz	Dictée et voix	Ditado e voz	Диктовка и голос	الإملاء والصوت
+Diff stats	差异统计	差分統計	Diff 통계	Estadísticas de cambios	Statistiques de diff	Estatísticas de diff	Статистика изменений	إحصائيات الفروق
+Direct connection	直接连接	直接接続	직접 연결	Conexión directa	Connexion directe	Conexão direta	Прямое подключение	اتصال مباشر
+Direct messages	私聊	ダイレクトメッセージ	다이렉트 메시지	Mensajes directos	Messages privés	Mensagens diretas	Личные сообщения	الرسائل المباشرة
+Directory	目录	ディレクトリ	디렉터리	Directorio	Répertoire	Diretório	Каталог	الدليل
+Disable	停用	無効にする	비활성화	Desactivar	Désactiver	Desativar	Отключить	تعطيل
+Disable auto-merge	禁用自动合并	自動マージを無効にする	자동 병합 해제	Desactivar la fusión automática	Désactiver la fusion automatique	Desativar merge automático	Отключить автослияние	تعطيل الدمج التلقائي
+Disabled	已禁用	無効	비활성화됨	Desactivado	Désactivé	Desativado	Отключён	معطّل
+Discard	放弃	破棄	버리기	Descartar	Abandonner	Descartar	Отменить	تجاهل
+Discard changes	放弃更改	変更を破棄	변경 사항 버리기	Descartar cambios	Abandonner les modifications	Descartar alterações	Отменить изменения	تجاهل التغييرات
+Discard changes?	放弃更改？	変更を破棄しますか？	변경 사항을 버릴까요?	¿Descartar cambios?	Abandonner les modifications ?	Descartar alterações?	Отменить изменения?	تجاهل التغييرات؟
+Disconnect	断开连接	切断	연결 끊기	Desconectar	Déconnecter	Desconectar	Отключиться	قطع الاتصال
+Disconnect…	断开连接…	切断…	연결 끊기…	Desconectar…	Déconnecter…	Desconectar…	Отключиться…	قطع الاتصال…
+Dismiss	关闭	閉じる	닫기	Descartar	Ignorer	Dispensar	Отклонить	تجاهل
+Display preferences	显示偏好	表示設定	표시 설정	Preferencias de visualización	Préférences d'affichage	Preferências de exibição	Настройки отображения	تفضيلات العرض
+Done	完成	完了	완료	Listo	Terminé	Concluir	Готово	تم
+Download saved file	下载已保存的文件	保存済みファイルをダウンロード	저장된 파일 다운로드	Descargar archivo guardado	Télécharger le fichier enregistré	Baixar arquivo salvo	Скачать сохранённый файл	تنزيل الملف المحفوظ
+Duplicate	复制	複製	복제	Duplicar	Dupliquer	Duplicar	Создать копию	تكرار
+Edit	编辑	編集	편집	Editar	Édition	Editar	Правка	تحرير
+Edit agent profile	编辑智能体配置	エージェントプロファイルを編集	에이전트 프로필 편집	Editar perfil de agente	Modifier le profil d'agent	Editar perfil de agente	Изменить профиль агента	تعديل ملف تعريف الوكيل
+Edit label	编辑标签	ラベルを編集	레이블 편집	Editar etiqueta	Modifier l'étiquette	Editar rótulo	Изменить название	تحرير التسمية
+Edit profile	编辑配置	プロファイルを編集	프로필 편집	Editar perfil	Modifier le profil	Editar perfil	Изменить профиль	تعديل ملف التعريف
+Editor, terminal and reading width	编辑器、终端和阅读宽度	エディタ、ターミナル、表示幅	편집기, 터미널 및 읽기 너비	Editor, terminal y ancho de lectura	Éditeur, terminal et largeur de lecture	Editor, terminal e largura de leitura	Редактор, терминал и ширина текста	المحرر والطرفية وعرض القراءة
+Edit…	编辑…	編集…	편집…	Editar…	Édition…	Editar…	Правка…	تحرير…
+Enable	启用	有効にする	활성화	Activar	Activer	Ativar	Включить	تفعيل
+Enabled	启用	有効	사용	Activado	Activé	Ativado	Включён	مفعّلة
+Enter a website or localhost:3000	输入网址或 localhost:3000	アドレスまたは localhost:3000 を入力	웹 주소 또는 localhost:3000 입력	Introduce una dirección o localhost:3000	Saisir une adresse ou localhost:3000	Digite um endereço ou localhost:3000	Введите адрес или localhost:3000	أدخل عنوان موقع أو localhost:3000
+Enter focus mode	进入专注模式	フォーカスモードを開始	집중 모드 시작	Entrar en modo de enfoque	Activer le mode concentration	Entrar no modo de foco	Включить режим фокуса	الدخول إلى وضع التركيز
+Enter session ID…	输入会话 ID…	セッション ID を入力…	세션 ID 입력…	Introducir ID de sesión…	Saisir l’ID de session…	Inserir ID da sessão…	Ввести ID сессии…	أدخل معرّف الجلسة…
+Error	错误	エラー	오류	Error	Erreur	Erro	Ошибка	خطأ
+Existing folder	现有文件夹	既存のフォルダ	기존 폴더	Carpeta existente	Dossier existant	Pasta existente	Существующая папка	مجلد موجود
+Exit focus mode	退出专注模式	フォーカスモードを終了	집중 모드 종료	Salir del modo de concentración	Quitter le mode concentration	Sair do modo de foco	Выйти из режима фокусировки	إنهاء وضع التركيز
+Experimental workspace bot	实验性工作区机器人	実験的なワークスペースボット	실험적 작업 공간 봇	Bot de espacio experimental	Bot d’espace de travail expérimental	Bot experimental do espaço	Экспериментальный бот пространства	روبوت مساحة العمل التجريبي
+Externally managed	由外部管理	外部で管理中	외부에서 관리	Gestión externa	Gestion externe	Gerenciamento externo	Внешнее управление	إدارة خارجية
+Failed	失败	失敗	실패	Fallida	Échec	Falhou	Ошибка	فشلت
+Feishu	飞书	Feishu	Feishu	Feishu	Feishu	Feishu	Feishu	Feishu
+File	文件	ファイル	파일	Archivo	Fichier	Arquivo	Файл	ملف
+File actions	文件操作	ファイル操作	파일 작업	Acciones de archivo	Actions du fichier	Ações do arquivo	Действия с файлом	إجراءات الملف
+File explorer	文件浏览器	ファイルエクスプローラ	파일 탐색기	Explorador de archivos	Explorateur de fichiers	Explorador de arquivos	Проводник	مستكشف الملفات
+File tree options	文件树选项	ファイルツリーの設定	파일 트리 옵션	Opciones del árbol de archivos	Options de l’arborescence	Opções da árvore de arquivos	Настройки дерева файлов	خيارات شجرة الملفات
+Files	文件	ファイル	파일	Archivos	Fichiers	Arquivos	Файлы	الملفات
+Files only	仅文件	ファイルのみ	파일만	Solo archivos	Fichiers uniquement	Somente arquivos	Только файлы	الملفات فقط
+Filter by label	按标签筛选	ラベルで絞り込む	레이블로 필터링	Filtrar por etiqueta	Filtrer par étiquette	Filtrar por etiqueta	Фильтр по метке	تصفية حسب التسمية
+Filter by project	选择项目	プロジェクトを選択	프로젝트 선택	Seleccionar proyecto	Sélectionner un projet	Selecionar projeto	Выберите проект	اختر المشروع
+Filter tasks or workspaces	筛选任务或工作区	タスクやワークスペースを絞り込む	작업 또는 작업 공간 필터	Filtrar tareas o espacios	Filtrer les tâches ou les espaces	Filtrar tarefas ou espaços	Фильтр задач и пространств	تصفية المهام أو مساحات العمل
+Filter workspaces	筛选工作区	ワークスペースを絞り込む	작업 공간 필터	Filtrar espacios	Filtrer les espaces	Filtrar espaços	Фильтр пространств	تصفية مساحات العمل
+Find	查找	検索	찾기	Buscar	Rechercher	Buscar	Найти	بحث
+Find a file by name or path…	按名称或路径查找文件…	ファイル名またはパスで検索…	이름 또는 경로로 파일 찾기…	Buscar archivo por nombre o ruta…	Rechercher un fichier par nom ou chemin…	Buscar arquivo por nome ou caminho…	Укажите имя или путь к файлу…	ابحث عن ملف بالاسم أو المسار…
+Find agents by title, project, workspace, or branch.	按标题、项目、工作区或分支查找 Agent。	タイトル、プロジェクト、ワークスペース、ブランチでエージェントを検索します。	제목, 프로젝트, 작업 공간 또는 브랜치로 에이전트를 찾습니다.	Busca agentes por título, proyecto, espacio o rama.	Recherchez les agents par titre, projet, espace ou branche.	Busque agentes por título, projeto, espaço ou branch.	Поиск агентов по заголовку, проекту, пространству или ветке.	ابحث عن وكلاء حسب العنوان أو المشروع أو مساحة العمل أو الفرع.
+Find file	查找文件	ファイルを検索	파일 찾기	Buscar archivo	Chercher un fichier	Localizar arquivo	Найти файл	البحث عن ملف
+Find in conversation	在对话中查找	会話内を検索	대화에서 찾기	Buscar en la conversación	Rechercher dans la conversation	Pesquisar na conversa	Найти в диалоге	بحث في المحادثة
+Find in file (Mod+F)	在文件中查找 (Mod+F)	ファイル内を検索 (Mod+F)	파일 내 찾기 (Mod+F)	Buscar en el archivo (Mod+F)	Rechercher dans le fichier (Mod+F)	Buscar no arquivo (Mod+F)	Поиск в файле (Mod+F)	البحث في الملف (Mod+F)
+Find in native sessions	在原生会话中查找	ネイティブセッションから検索	네이티브 세션에서 찾기	Buscar en sesiones nativas	Rechercher dans les sessions natives	Procurar nas sessões nativas	Найти в нативных сессиях	البحث في الجلسات الأصلية
+Find in terminal	在终端中查找	ターミナル内を検索	터미널에서 찾기	Buscar en la terminal	Rechercher dans le terminal	Pesquisar no terminal	Поиск в терминале	بحث في الطرفية
+Find in terminal…	在终端中查找…	ターミナル内を検索…	터미널에서 찾기…	Buscar en la terminal…	Rechercher dans le terminal…	Pesquisar no terminal…	Поиск в терминале…	بحث في الطرفية…
+Find…	查找…	検索…	찾기…	Buscar…	Rechercher…	Buscar…	Найти…	بحث…
+First agent	首个 Agent	最初のエージェント	첫 에이전트	Primer agente	Premier agent	Primeiro agente	Первый агент	الوكيل الأول
+First message	首条消息	最初のメッセージ	첫 메시지	Primer mensaje	Premier message	Primeira mensagem	Первое сообщение	الرسالة الأولى
+Folder	文件夹	フォルダ	폴더	Carpeta	Dossier	Pasta	Папка	مجلد
+Folder name	文件夹名称	フォルダ名	폴더 이름	Nombre de la carpeta	Nom du dossier	Nome da pasta	Имя папки	اسم المجلد
+Forget request	忘记请求	リクエストを削除	요청 기록 삭제	Olvidar solicitud	Oublier la demande	Esquecer solicitação	Забыть запрос	نسيان الطلب
+Fork from here	从此处分叉	ここから分岐	여기에서 분기	Bifurcar desde aquí	Créer une branche ici	Ramificar daqui	Ответвить отсюда	تفريع من هنا
+Forward	前进	進む	앞으로	Adelante	Suivant	Avançar	Вперед	إلى الأمام
+Git	Git	Git	Git	Git	Git	Git	Git	Git
+Git actions	Git 操作	Git の操作	Git 작업	Acciones de Git	Actions Git	Ações do Git	Действия Git	إجراءات Git
+Go	前往	移動	이동	Ir	Accéder	Ir	Перейти	انتقال
+Go to Line…	跳转到行…	指定行に移動…	줄로 이동…	Ir a la línea…	Aller à la ligne…	Ir para a linha…	Перейти к строке…	انتقال إلى سطر…
+Go to a workspace, agent, or command	前往工作区、Agent 或命令	ワークスペース、エージェント、コマンドを選択	작업 공간, 에이전트 또는 명령 선택	Elige un espacio, agente o comando	Sélectionnez un espace, un agent ou une commande	Escolha um espaço, agente ou comando	Выберите пространство, агента или команду	اختر مساحة عمل أو وكيلًا أو أمرًا
+Go to line	跳转到行	指定行に移動	줄로 이동	Ir a la línea	Aller à la ligne	Ir para a linha	Перейти к строке	انتقال إلى سطر
+Group by status	按状态分组	ステータスでグループ化	상태별 그룹화	Agrupar por estado	Grouper par statut	Agrupar por status	Группировать по статусу	تجميع حسب الحالة
+Guide the current turn	引导当前轮次	現在のターンに追加の指示を送信	현재 턴에 지시 추가	Orientar el turno actual	Guider le tour actuel	Orientar a rodada atual	Скорректировать текущий ход	توجيه الجولة الحالية
+Hide hidden files	隐藏隐藏文件	隠しファイルを非表示	숨겨진 파일 숨기기	Ocultar archivos ocultos	Masquer les fichiers cachés	Ocultar arquivos ocultos	Скрыть скрытые файлы	إخفاء الملفات المخفية
+History	记录	履歴	기록	Historial	Historique	Histórico	История	السجل
+Host address	主机地址	ホストアドレス	호스트 주소	Dirección del host	Adresse de l’hôte	Endereço do host	Адрес хоста	عنوان المضيف
+Host monitor	主机监控	ホストモニター	호스트 모니터	Monitor del host	Moniteur de l’hôte	Monitor do host	Монитор хоста	مراقبة المضيف
+Host settings	主机设置	ホスト設定	호스트 설정	Ajustes del host	Réglages de l’hôte	Configurações do host	Настройки хоста	إعدادات المضيف
+Hosts	主机	ホスト	호스트	Hosts	Hôtes	Hosts	Хосты	المضيفون
+Idle	空闲	待機中	대기 중	Inactivo	Inactif	Inativo	Простаивает	خاملة
+Ignore whitespace	忽略空白差异	空白を無視	공백 무시	Ignorar espacios	Ignorer les espaces	Ignorar espaços	Игнорировать пробелы	تجاهل المسافات
+Import a session	导入会话	セッションをインポート	세션 가져오기	Importar una sesión	Importer une session	Importar uma sessão	Импорт сеанса	استيراد جلسة
+Import from provider	从提供商导入	プロバイダーからインポート	제공자에서 가져오기	Importar del proveedor	Importer depuis le fournisseur	Importar do provedor	Импорт от провайдера	استيراد من المزوّد
+Import session	导入会话	セッションをインポート	세션 가져오기	Importar sesión	Importer une session	Importar sessão	Импортировать сессию	استيراد جلسة
+Include group chats	允许群聊	グループチャットを含める	그룹 채팅 포함	Incluir chats grupales	Inclure les groupes	Incluir grupos	Включить групповые чаты	تضمين المحادثات الجماعية
+Input	输入	入力	입력	Entrada	Entrée	Entrada	Входные данные	مدخل
+Install aitd or set AITD_BIN to start a local host. You can also connect to another computer.	安装 aitd 或设置 AITD_BIN 以启动本地主机。也可以连接其他电脑。	ローカルホストを起動するには aitd をインストールするか AITD_BIN を設定してください。別のコンピュータにも接続できます。	로컬 호스트를 시작하려면 aitd를 설치하거나 AITD_BIN을 설정하세요. 다른 컴퓨터에 연결할 수도 있습니다.	Instala aitd o configura AITD_BIN para iniciar un host local. También puedes conectarte a otro equipo.	Installez aitd ou définissez AITD_BIN pour démarrer un hôte local. Vous pouvez aussi vous connecter à un autre ordinateur.	Instale o aitd ou defina AITD_BIN para iniciar um host local. Você também pode se conectar a outro computador.	Установите aitd или задайте AITD_BIN для запуска локального хоста. Можно также подключиться к другому компьютеру.	ثبّت aitd أو اضبط AITD_BIN لتشغيل مضيف محلي. يمكنك أيضًا الاتصال بجهاز كمبيوتر آخر.
+Installed	已安装	インストール済み	설치됨	Instalada	Installée	Instalada	Установлена	مثبّت
+Interrupt	中断	中断	중단	Interrumpir	Interrompre	Interromper	Прервать	مقاطعة
+Jump to prompt	跳转到提示词	プロンプトに移動	프롬프트로 이동	Ir a la instrucción	Aller à la consigne	Ir para o prompt	Перейти к запросу	الانتقال إلى التعليمات
+Keep Ait in the menu bar after closing the last window	关闭最后一个窗口后在菜单栏保留 Ait	最後のウインドウを閉じてもメニューバーに Ait を残す	마지막 창을 닫아도 메뉴 막대에 Ait 유지	Mantener Ait en la barra de menús al cerrar la última ventana	Garder Ait dans la barre des menus à la fermeture de la dernière fenêtre	Manter o Ait na barra de menus ao fechar a última janela	Оставлять Ait в строке меню при закрытии последнего окна	إبقاء Ait في شريط القوائم بعد إغلاق آخر نافذة
+Keep local daemon running after quit	退出后保持本地守护进程运行	終了後もローカルデーモンを実行	종료 후에도 로컬 데몬 실행	Mantener el daemon local al salir	Garder le service local actif après avoir quitté	Manter o daemon local ativo ao sair	Не останавливать службу при выходе	إبقاء الخدمة المحلية قيد التشغيل بعد الخروج
+Keep saved key	保留已保存的密钥	保存済みの鍵を使用	저장된 키 유지	Conservar clave guardada	Conserver la clé enregistrée	Manter chave salva	Оставить сохранённый ключ	الاحتفاظ بالمفتاح المحفوظ
+Keyboard Shortcuts…	键盘快捷键…	キーボードショートカット…	키보드 단축키…	Atajos de teclado…	Raccourcis clavier…	Atalhos de teclado…	Сочетания клавиш…	اختصارات لوحة المفاتيح…
+Keyboard shortcuts	键盘快捷键	キーボードショートカット	키보드 단축키	Atajos de teclado	Raccourcis clavier	Atalhos de teclado	Сочетания клавиш	اختصارات لوحة المفاتيح
+Label name	标签名称	ラベル名	레이블 이름	Nombre de la etiqueta	Nom de l’étiquette	Nome da etiqueta	Название метки	اسم التسمية
+Labels	标签	ラベル	레이블	Etiquetas	Libellés	Etiquetas	Метки	التسميات
+Language	语言	言語	언어	Idioma	Langue	Idioma	Язык	لغة
+Larger text	放大字号	文字を大きく	글자 크게	Ampliar texto	Agrandir le texte	Aumentar texto	Увеличить текст	تكبير النص
+Lark	Lark	Lark	Lark	Lark	Lark	Lark	Lark	Lark
+Last activity	最近活动	最終アクティビティ	마지막 활동	Última actividad	Dernière activité	Última atividade	Последняя активность	آخر نشاط
+Latest message	最新消息	最新のメッセージ	최신 메시지	Último mensaje	Dernier message	Última mensagem	Последнее сообщение	أحدث رسالة
+Light	浅色	ライト	라이트	Claro	Clair	Claro	Светлая	فاتح
+Links	链接	リンク	링크	Enlaces	Liens	Links	Ссылки	الروابط
+Listen on next launch	下次启动时的监听地址	次回起動時の待ち受けアドレス	다음 시작 시 수신 주소	Dirección de escucha al iniciar	Adresse d’écoute au prochain démarrage	Endereço na próxima inicialização	Адрес при следующем запуске	عنوان الاستماع عند التشغيل التالي
+Live resource use and Ait daemon status.	实时资源使用情况和 Ait 守护进程状态。	リソース使用量と Ait デーモンの状態をリアルタイムで表示します。	실시간 리소스 사용량과 Ait 데몬 상태입니다.	Uso de recursos en vivo y estado del daemon de Ait.	Ressources en temps réel et état du service Ait.	Uso de recursos em tempo real e estado do daemon Ait.	Использование ресурсов и состояние службы Ait.	استخدام الموارد المباشر وحالة خدمة Ait.
+Load earlier messages	加载更早的消息	以前のメッセージを読み込む	이전 메시지 불러오기	Cargar mensajes anteriores	Charger les messages précédents	Carregar mensagens anteriores	Загрузить предыдущие сообщения	تحميل الرسائل السابقة
+Load more	加载更多	さらに読み込む	더 보기	Cargar más	Charger plus	Carregar mais	Загрузить ещё	تحميل المزيد
+Loading conversation…	正在加载对话…	会話を読み込み中…	대화 불러오는 중…	Cargando conversación…	Chargement de la conversation…	Carregando conversa…	Загрузка диалога…	جارٍ تحميل المحادثة…
+Loading…	加载中…	読み込み中…	불러오는 중…	Cargando…	Chargement…	Carregando…	Загрузка…	جارٍ التحميل…
+Local	本地	ローカル	로컬	Local	Local	Local	Локальная	محلي
+Local WebKit session	本地 WebKit 会话	ローカル WebKit セッション	로컬 WebKit 세션	Sesión local de WebKit	Session WebKit locale	Sessão local do WebKit	Локальный сеанс WebKit	جلسة WebKit محلية
+Local daemon	本地守护进程	ローカルデーモン	로컬 데몬	Daemon local	Service local	Daemon local	Локальная служба	الخدمة المحلية
+Local directory	本地目录	ローカルディレクトリ	로컬 디렉터리	Directorio local	Répertoire local	Diretório local	Локальный каталог	دليل محلي
+Local host	本地主机	ローカルホスト	로컬 호스트	Host local	Hôte local	Host local	Локальный хост	المضيف المحلي
+Local workspace browser	本地工作区浏览器	ローカルワークスペースのブラウザー	로컬 작업 공간 브라우저	Navegador del espacio de trabajo local	Navigateur de l’espace de travail local	Navegador do espaço de trabalho local	Браузер локального рабочего пространства	متصفح مساحة العمل المحلية
+Manage access to projects and workspaces on this host.	管理此主机上项目和工作区的访问权限。	このホストのプロジェクトとワークスペースへのアクセスを管理します。	이 호스트의 프로젝트와 작업 공간 접근 권한을 관리합니다.	Gestiona el acceso a proyectos y espacios en este host.	Gérez l’accès aux projets et aux espaces de cet hôte.	Gerencie o acesso a projetos e espaços neste host.	Настройте доступ к проектам и пространствам на этом хосте.	أدِر الوصول إلى المشاريع ومساحات العمل على هذا المضيف.
+Manage labels	管理标签	ラベルを管理	레이블 관리	Gestionar etiquetas	Gérer les étiquettes	Gerenciar etiquetas	Управление метками	إدارة التسميات
+Manage profiles	管理配置	プロファイルを管理	프로필 관리	Administrar perfiles	Gérer les profils	Gerenciar perfis	Управление профилями терминала	إدارة ملفات التعريف
+Managed by this app	由此应用管理	このアプリで管理中	이 앱에서 관리	Gestionado por esta aplicación	Géré par l’application	Gerenciado pelo app	Управляется приложением	يديره هذا التطبيق
+Manage…	管理…	管理…	관리…	Gestionar…	Gérer…	Gerenciar…	Управление…	إدارة…
+Mark done	标记完成	完了にする	완료로 표시	Marcar como hecha	Marquer comme terminée	Marcar como concluída	Отметить выполненной	وضع علامة كمكتملة
+Mark read	标记为已读	既読にする	읽음으로 표시	Marcar como leído	Marquer comme lu	Marcar como lido	Отметить как прочитанное	تعليم كمقروء
+Mark unread	标记为未读	未読にする	읽지 않음으로 표시	Marcar como no leído	Marquer comme non lu	Marcar como não lido	Отметить как непрочитанное	تعليم كغير مقروء
+Memory	记忆	メモリ	메모리	Memoria	Mémoire	Memória	Память	الذاكرة
+Merge commit	合并提交	マージコミット	병합 커밋	Commit de fusión	Commit de fusion	Commit de merge	Коммит слияния	التزام دمج
+Message access	消息访问权限	メッセージの受信範囲	메시지 접근 권한	Acceso a mensajes	Accès aux messages	Acesso às mensagens	Доступ к сообщениям	الوصول إلى الرسائل
+Metadata generation	元数据生成	メタデータ生成	메타데이터 생성	Generación de metadatos	Génération de métadonnées	Geração de metadados	Генерация метаданных	إنشاء البيانات الوصفية
+Microphone	麦克风	マイク	마이크	Micrófono	Microphone	Microfone	Микрофон	ميكروفون
+Mod+Enter to send	Mod+Enter 发送	Mod+Enter で送信	Mod+Enter로 전송	Mod+Enter para enviar	Mod+Enter pour envoyer	Mod+Enter para enviar	Mod+Enter для отправки	Mod+Enter للإرسال
+Model	模型	モデル	모델	Modelo	Modèle	Modelo	Модель	النموذج
+Model ID	模型 ID	モデルID	모델 ID	ID del modelo	ID du modèle	ID do modelo	ID модели	معرّف النموذج
+Model presets	模型预设	モデルプリセット	모델 프리셋	Ajustes de modelo	Préréglages de modèle	Predefinições de modelo	Предустановки модели	إعدادات النموذج المسبقة
+Monitor	监控主机	ホストを監視	호스트 모니터링	Supervisar host	Surveiller l’hôte	Monitorar host	Мониторинг хоста	مراقبة المضيف
+More project options	更多项目选项	その他のプロジェクト設定	프로젝트 옵션 더 보기	Más opciones de proyecto	Autres options du projet	Mais opções do projeto	Другие параметры проекта	خيارات أخرى للمشروع
+Move Tab Left	向左移动标签	タブを左に移動	탭을 왼쪽으로 이동	Mover pestaña hacia la izquierda	Déplacer l'onglet vers la gauche	Mover aba para a esquerda	Переместить вкладку влево	نقل علامة التبويب إلى اليسار
+Move Tab Right	向右移动标签	タブを右に移動	탭을 오른쪽으로 이동	Mover pestaña a la derecha	Déplacer l'onglet vers la droite	Mover aba para a direita	Переместить вкладку вправо	نقل علامة التبويب إلى اليمين
+Move tab left	向左移动标签	タブを左に移動	탭을 왼쪽으로 이동	Mover pestaña hacia la izquierda	Déplacer l'onglet vers la gauche	Mover aba para a esquerda	Переместить вкладку влево	نقل علامة التبويب إلى اليسار
+Move tab right	向右移动标签	タブを右に移動	탭을 오른쪽으로 이동	Mover pestaña a la derecha	Déplacer l'onglet vers la droite	Mover aba para a direita	Переместить вкладку вправо	نقل علامة التبويب إلى اليمين
+Name	名称	名前	이름	Nombre	Nom	Nome	Название	الاسم
+Native sessions	原生会话	ネイティブセッション	네이티브 세션	Sesiones nativas	Sessions natives	Sessões nativas	Нативные сессии	الجلسات الأصلية
+Needs input	需要填写	入力が必要	입력 필요	Necesita entrada	Nécessite une saisie	Precisa de entrada	Требуется ввод	يتطلب إدخالًا
+New Agent	新建 Agent	新しいエージェント	새 에이전트	Nuevo agente	Nouvel agent	Novo Agente	Новый агент	وكيل جديد
+New Browser Tab	新建浏览器标签	新しいブラウザタブ	새 브라우저 탭	Nueva pestaña del navegador	Nouvel onglet du navigateur	Nova aba de navegador	Новая вкладка браузера	علامة تبويب متصفح جديدة
+New Tab	新建标签	新しいタブ	새 탭	Nueva pestaña	Nouvel onglet	Nova aba	Новая вкладка	علامة تبويب جديدة
+New Terminal	新建终端	新しいターミナル	새 터미널	Nueva terminal	Nouveau terminal	Novo terminal	Новый терминал	طرفية جديدة
+New Window	新建窗口	新規ウインドウ	새 창	Nueva ventana	Nouvelle fenêtre	Nova janela	Новое окно	نافذة جديدة
+New Workspace…	新建工作区…	新しいワークスペース…	새 워크스페이스…	Nuevo espacio de trabajo…	Nouvel espace de travail…	Novo workspace…	Новое рабочее пространство…	مساحة عمل جديدة…
+New agent	新建 Agent	新しいエージェント	새 에이전트	Nuevo agente	Nouvel agent	Novo Agente	Новый агент	وكيل جديد
+New branch	新建分支	新しいブランチ	새 브랜치	Nueva rama	Nouvelle branche	Nova branch	Новая ветка	فرع جديد
+New browser tab	新建浏览器标签	新しいブラウザタブ	새 브라우저 탭	Nueva pestaña del navegador	Nouvel onglet du navigateur	Nova aba de navegador	Новая вкладка браузера	علامة تبويب متصفح جديدة
+New file	新建文件	新規ファイル	새 파일	Nuevo archivo	Nouveau fichier	Novo arquivo	Новый файл	ملف جديد
+New folder	新建文件夹	新規フォルダ	새 폴더	Nueva carpeta	Nouveau dossier	Nova pasta	Новая папка	مجلد جديد
+New model preset	新建模型预设	モデルプリセットを作成	모델 프리셋 만들기	Nuevo ajuste predefinido de modelo	Nouveau préréglage de modèle	Nova predefinição de modelo	Новый пресет модели	إعداد مسبق جديد للنموذج
+New profile	新建配置	新しいプロファイル	새 프로필	Nuevo perfil	Nouveau profil	Novo perfil	Новый профиль	ملف تعريف جديد
+New schedule	新建计划	新しいスケジュール	새 일정	Nueva programación	Nouvelle planification	Novo agendamento	Новое расписание	جدول جديد
+New share	新建共享	共有を追加	새 공유	Compartir	Nouveau partage	Compartilhar	Открыть доступ	مشاركة جديدة
+New tab	新建标签	新しいタブ	새 탭	Nueva pestaña	Nouvel onglet	Nova aba	Новая вкладка	علامة تبويب جديدة
+New terminal	新建终端	新しいターミナル	새 터미널	Nueva terminal	Nouveau terminal	Novo terminal	Новый терминал	طرفية جديدة
+New window	新建窗口	新規ウインドウ	새 창	Nueva ventana	Nouvelle fenêtre	Nova janela	Новое окно	نافذة جديدة
+New workspace	新建工作区	新しいワークスペース	새 워크스페이스	Nuevo espacio de trabajo	Nouvel espace de travail	Novo workspace	Новое рабочее пространство	مساحة عمل جديدة
+New worktree	新建工作树	新しいワークツリー	새 워크트리	Nuevo worktree	Nouveau worktree	Novo worktree	Новый worktree	شجرة عمل جديدة
+Next Tab	下一个标签	次のタブ	다음 탭	Pestaña siguiente	Onglet suivant	Próxima aba	Следующая вкладка	علامة التبويب التالية
+Next Workspace	下一个工作区	次のワークスペース	다음 워크스페이스	Siguiente espacio de trabajo	Espace de travail suivant	Próximo workspace	Следующее рабочее пространство	مساحة العمل التالية
+Next match	下一个匹配项	次の一致	다음 일치 항목	Siguiente coincidencia	Résultat suivant	Próxima correspondência	Следующее совпадение	التطابق التالي
+Next tab	下一个标签	次のタブ	다음 탭	Pestaña siguiente	Onglet suivant	Próxima aba	Следующая вкладка	علامة التبويب التالية
+Next workspace	下一个工作区	次のワークスペース	다음 워크스페이스	Siguiente espacio de trabajo	Espace de travail suivant	Próximo workspace	Следующее рабочее пространство	مساحة العمل التالية
+No active tasks	没有活跃任务	進行中のタスクはありません	활성 작업 없음	No hay tareas activas	Aucune tâche active	Nenhuma tarefa ativa	Нет активных задач	لا توجد مهام نشطة
+No branches found.	没有找到分支。	ブランチが見つかりません。	브랜치를 찾을 수 없습니다.	No se encontraron ramas.	Aucune branche trouvée.	Nenhuma branch encontrada.	Ветки не найдены.	لم يتم العثور على فروع.
+No changes	没有更改	変更はありません	변경사항 없음	Sin cambios	Aucune modification	Nenhuma alteração	Нет изменений	لا توجد تغييرات
+No changes to show	没有可显示的更改	表示する変更はありません	표시할 변경 사항 없음	Sin cambios que mostrar	Aucune modification à afficher	Nenhuma alteração para mostrar	Нет изменений для показа	لا تغييرات لعرضها
+No files	没有文件	ファイルなし	파일 없음	Sin archivos	Aucun fichier	Nenhum arquivo	Нет файлов	لا توجد ملفات
+No matches	无匹配项	一致なし	일치 항목 없음	Sin coincidencias	Aucun résultat	Nenhuma correspondência	Нет совпадений	لا توجد تطابقات
+No matching tasks	没有匹配的任务	一致するタスクはありません	일치하는 작업이 없습니다	No hay tareas coincidentes	Aucune tâche correspondante	Nenhuma tarefa encontrada	Подходящих задач нет	لا توجد مهام مطابقة
+No matching workspaces	没有匹配的工作区	一致するワークスペースがありません	일치하는 워크스페이스가 없습니다	Ningún espacio de trabajo coincide	Aucun espace de travail ne correspond	Nenhum espaço de trabalho corresponde	Нет подходящих рабочих пространств	لا توجد مساحات عمل مطابقة
+No output	没有输出	出力なし	출력 없음	Sin salida	Aucune sortie	Nenhuma saída	Нет вывода	لا يوجد إخراج
+No projects yet	还没有项目	プロジェクトがまだありません	아직 프로젝트가 없습니다	Aún no hay proyectos	Aucun projet pour l'instant	Nenhum projeto ainda	Пока нет проектов	لا توجد مشاريع حتى الآن
+No recorded calls in this period.	此时间段内没有调用记录。	この期間の呼び出し記録はありません。	이 기간에 기록된 호출이 없습니다.	No hay llamadas registradas en este periodo.	Aucun appel enregistré sur cette période.	Nenhuma chamada registrada neste período.	За этот период вызовов не было.	لا توجد استدعاءات مسجلة في هذه الفترة.
+No results	无结果	結果なし	결과 없음	Sin resultados	Aucun résultat	Sem resultados	Нет результатов	لا توجد نتائج
+No tasks	暂无任务	タスクはありません	작업이 없습니다	No hay tareas aquí	Aucune tâche ici	Nenhuma tarefa aqui	Задач нет	لا توجد مهام هنا
+No usage data	暂无用量数据	使用量データがありません	사용량 데이터 없음	Sin datos de uso	Aucune donnée d'utilisation	Sem dados de uso	Нет данных об использовании	لا توجد بيانات استخدام
+None	无	なし	없음	Ninguno	Aucun	Nenhum	Нет	بلا
+Not installed	未安装	未インストール	설치되지 않음	No instalado	Non installé	Não instalado	Не установлен	غير مثبت
+Not set	未设置	未設定	설정되지 않음	Sin asignar	Non défini	Não definido	Не задано	غير معين
+Notepad	记事本	ノート	노트	Bloc de notas	Notes	Bloco de notas	Блокнот	مفكرة
+Notifications	通知	通知	알림	Notificaciones	Notifications	Notificações	Уведомления	الإشعارات
+Off	关闭	オフ	꺼짐	Apagado	Désactivé	Desativado	Выключено	إيقاف
+Offer Ait MCP tools to agents	向智能体提供 Ait MCP 工具	エージェントに Ait の MCP ツールを提供	에이전트에 Ait MCP 도구 제공	Ofrecer herramientas MCP de Ait a los agentes	Proposer les outils MCP d’Ait aux agents	Oferecer ferramentas MCP do Ait aos agentes	Предлагать агентам MCP-инструменты Ait	إتاحة أدوات MCP من Ait للوكلاء
+Offline	离线	オフライン	오프라인	Sin conexión	Hors ligne	Offline	Офлайн	غير متصل
+Older messages	更早的消息	以前のメッセージ	이전 메시지	Mensajes anteriores	Messages précédents	Mensagens anteriores	Предыдущие сообщения	الرسائل الأقدم
+Oldest first	最早优先	古い順	오래된 순	Más antiguas primero	Plus anciennes d’abord	Mais antigas primeiro	Сначала старые	الأقدم أولًا
+On	开启	オン	켜짐	Activado	Activé	Ativado	Включено	تشغيل
+One-time secret	仅显示一次的密钥	一度だけ表示されるシークレット	한 번만 표시되는 시크릿	Secreto de visualización única	Secret affiché une seule fois	Segredo exibido uma única vez	Секрет показывается один раз	سر يظهر مرة واحدة
+Online service	在线服务	オンラインサービス	온라인 서비스	Servicio en línea	Service en ligne	Serviço online	Онлайн-сервис	الخدمة عبر الإنترنت
+Open	打开	オープン	열림	Abierta	Ouverte	Aberto	Открыт	مفتوح
+Open File…	打开文件…	ファイルを開く…	파일 열기…	Abrir archivo…	Ouvrir le fichier…	Abrir arquivo…	Открыть файл…	افتح الملف…
+Open Folder…	打开文件夹…	フォルダを開く…	폴더 열기…	Abrir carpeta…	Ouvrir un dossier…	Abrir pasta…	Открыть папку…	فتح مجلد…
+Open a folder on the host	打开主机上的文件夹	ホスト上のフォルダを開く	호스트의 폴더 열기	Abrir una carpeta del host	Ouvrir un dossier sur l’hôte	Abrir uma pasta no host	Открыть папку на хосте	فتح مجلد على المضيف
+Open a tab	打开标签页	タブを開く	탭 열기	Abrir pestaña	Ouvrir un onglet	Abrir aba	Открыть вкладку	فتح علامة تبويب
+Open agent	打开 Agent	エージェントを開く	에이전트 열기	Abrir agente	Ouvrir l’agent	Abrir agente	Открыть агента	فتح الوكيل
+Open agent link	打开 Agent 链接	エージェントリンクを開く	에이전트 링크 열기	Abrir enlace de agente	Ouvrir le lien de l’agent	Abrir link do agente	Открыть ссылку на агента	فتح رابط الوكيل
+Open agent link…	打开 Agent 链接…	エージェントリンクを開く…	에이전트 링크 열기…	Abrir enlace de agente…	Ouvrir le lien de l’agent…	Abrir link do agente…	Открыть ссылку на агента…	فتح رابط الوكيل…
+Open by path	通过路径打开	パスを指定して開く	경로로 열기	Abrir por ruta	Ouvrir par chemin	Abrir por caminho	Открыть по пути	فتح باستخدام المسار
+Open conversation	打开会话	会話を開く	대화 열기	Abrir conversación	Ouvrir la conversation	Abrir conversa	Открыть диалог	فتح المحادثة
+Open file	打开文件	ファイルを開く	파일 열기	Abrir archivo	Ouvrir le fichier	Abrir arquivo	Открыть файл	افتح الملف
+Open folder	打开文件夹	フォルダを開く	폴더 열기	Abrir carpeta	Ouvrir un dossier	Abrir pasta	Открыть папку	فتح مجلد
+Open in Editor…	在编辑器中打开…	エディタで開く…	편집기에서 열기…	Abrir en el editor…	Ouvrir dans l’éditeur…	Abrir no editor…	Открыть в редакторе…	فتح في المحرر…
+Open in browser	在浏览器中打开	ブラウザで開く	브라우저에서 열기	Abrir en el navegador	Ouvrir dans le navigateur	Abrir no navegador	Открыть в браузере	فتح في المتصفح
+Open in default browser	在默认浏览器中打开	既定のブラウザーで開く	기본 브라우저에서 열기	Abrir en el navegador predeterminado	Ouvrir dans le navigateur par défaut	Abrir no navegador padrão	Открыть в браузере по умолчанию	فتح في المتصفح الافتراضي
+Open in editor	在编辑器中打开	エディタで開く	편집기에서 열기	Abrir en el editor	Ouvrir dans l’éditeur	Abrir no editor	Открыть в редакторе	فتح في المحرر
+Open in editor…	在编辑器中打开…	エディタで開く…	편집기에서 열기…	Abrir en el editor…	Ouvrir dans l’éditeur…	Abrir no editor…	Открыть в редакторе…	فتح في المحرر…
+Open in new window	在新窗口中打开	新しいウィンドウで開く	새 창에서 열기	Abrir en una ventana nueva	Ouvrir dans une nouvelle fenêtre	Abrir em nova janela	Открыть в новом окне	فتح في نافذة جديدة
+Open link	打开链接	リンクを開く	링크 열기	Abrir enlace	Ouvrir le lien	Abrir link	Открыть ссылку	فتح الرابط
+Open parent agent	打开父 Agent	親エージェントを開く	상위 에이전트 열기	Abrir agente principal	Ouvrir l’agent parent	Abrir agente pai	Открыть родительского агента	فتح الوكيل الأصل
+Open project	打开项目	プロジェクトを開く	프로젝트 열기	Abrir proyecto	Ouvrir un projet	Abrir projeto	Открыть проект	فتح مشروع
+Open terminal with profile	按配置打开终端	プロファイルでターミナルを開く	프로필로 터미널 열기	Abrir terminal con perfil	Ouvrir un terminal avec un profil	Abrir terminal com perfil	Открыть терминал с профилем	فتح الطرفية بملف تعريف
+Open this path	打开此路径	このパスを開く	이 경로 열기	Abrir esta ruta	Ouvrir ce chemin	Abrir este caminho	Открыть этот путь	فتح هذا المسار
+Open workspace	打开工作区	ワークスペースを開く	작업 공간 열기	Abrir espacio	Ouvrir l’espace	Abrir espaço	Открыть пространство	فتح مساحة العمل
+Optional	可选	任意	선택 사항	Opcional	Facultatif	Opcional	Необязательно	اختياري
+Outcome	结论	結果	결과	Resultado	Conclusion	Resultado	Итог	النتيجة
+Output	输出	出力	출력	Salida	Sortie	Saída	Вывод	المخرجات
+Page links	页面链接	ページ内のリンク	페이지 링크	Enlaces de la página	Liens de la page	Links da página	Ссылки на странице	روابط الصفحة
+Pair	配对	ペアリング	페어링	Vincular	Associer	Parear	Связать	إقران
+Parent directory	父目录	親ディレクトリ	상위 디렉터리	Directorio superior	Répertoire parent	Diretório pai	Родительский каталог	الدليل الأصل
+Paste	粘贴	貼り付け	붙여넣기	Pegar	Coller	Colar	Вставить	لصق
+Paste private key	粘贴私钥	秘密鍵を貼り付け	개인 키 붙여넣기	Pegar clave privada	Coller la clé privée	Colar chave privada	Вставить закрытый ключ	لصق المفتاح الخاص
+Pause	暂停	一時停止	일시 중지	Pausar	Mettre en pause	Pausar	Приостановить	إيقاف مؤقت
+Permission mode	权限模式	権限モード	권한 모드	Modo de permisos	Mode d’autorisation	Modo de permissão	Режим разрешений	وضع الأذونات
+Permission request	权限请求	権限リクエスト	권한 요청	Solicitud de permiso	Demande d’autorisation	Pedido de permissão	Запрос разрешения	طلب إذن
+Permissions	权限	権限	권한	Permisos	Autorisations	Permissões	Разрешения	الأذونات
+Pin or Unpin Workspace	固定或取消固定工作区	ワークスペースの固定を切り替え	작업 공간 고정 전환	Fijar o desfijar espacio	Épingler ou détacher l’espace	Fixar ou desafixar espaço	Закрепить или открепить пространство	تثبيت مساحة العمل أو إلغاء تثبيتها
+Pin or unpin workspace	固定或取消固定工作区	ワークスペースの固定を切り替え	작업 공간 고정 전환	Fijar o desfijar espacio	Épingler ou détacher l’espace	Fixar ou desafixar espaço	Закрепить или открепить пространство	تثبيت مساحة العمل أو إلغاء تثبيتها
+Pin workspace	固定工作区	ワークスペースを固定	작업 공간 고정	Fijar espacio	Épingler l’espace	Fixar espaço	Закрепить пространство	تثبيت مساحة العمل
+Pinned	已固定	固定済み	고정됨	Fijado	Épinglé	Fixado	Закреплено	مثبّت
+Port	端口	ポート	포트	Puerto	Port	Porta	Порт	المنفذ
+Preset name	预设名称	プリセット名	프리셋 이름	Nombre del ajuste	Nom du préréglage	Nome da predefinição	Название пресета	اسم الإعداد المسبق
+Preview	预览	プレビュー	미리보기	Vista previa	Aperçu	Prévia	Предпросмотр	معاينة
+Previous Tab	上一个标签	前のタブ	이전 탭	Pestaña anterior	Onglet précédent	Aba anterior	Предыдущая вкладка	علامة التبويب السابقة
+Previous Workspace	上一个工作区	前のワークスペース	이전 워크스페이스	Espacio de trabajo anterior	Espace de travail précédent	Workspace anterior	Предыдущее рабочее пространство	مساحة العمل السابقة
+Previous match	上一个匹配项	前の一致	이전 일치 항목	Coincidencia anterior	Résultat précédent	Correspondência anterior	Предыдущее совпадение	التطابق السابق
+Previous tab	上一个标签	前のタブ	이전 탭	Pestaña anterior	Onglet précédent	Aba anterior	Предыдущая вкладка	علامة التبويب السابقة
+Previous workspace	上一个工作区	前のワークスペース	이전 워크스페이스	Espacio de trabajo anterior	Espace de travail précédent	Workspace anterior	Предыдущее рабочее пространство	مساحة العمل السابقة
+Project name	项目名称	プロジェクト名	프로젝트 이름	Nombre del proyecto	Nom du projet	Nome do projeto	Название проекта	اسم المشروع
+Project options	项目操作	プロジェクトアクション	프로젝트 작업	Acciones del proyecto	Actions du projet	Ações do projeto	Действия проекта	إجراءات المشروع
+Project settings	项目设置	プロジェクト設定	프로젝트 설정	Ajustes del proyecto	Réglages du projet	Configurações do projeto	Настройки проекта	إعدادات المشروع
+Prompt	提示词	プロンプト	프롬프트	Prompt	Prompt	Prompt	Промпт	مطالبة
+Prompt suggestions	提示词建议	プロンプトの提案	프롬프트 제안	Sugerencias de instrucciones	Suggestions de consignes	Sugestões de prompts	Подсказки для запросов	اقتراحات التعليمات
+Provider	服务提供方	プロバイダー	제공자	Proveedor	Fournisseur	Provedor	Провайдер	المزوّد
+Provider default	使用默认值	プロバイダーのデフォルト	제공자 기본값	Predeterminado del proveedor	Par défaut du fournisseur	Padrão do provedor	По умолчанию у провайдера	الافتراضي للمزوّد
+Providers	提供方	プロバイダー	제공자	Proveedores	Fournisseurs	Provedores	Провайдеры	المزودون
+Pull	拉取	プル	풀	Pull	Pull	Pull	Получить изменения	سحب
+Pull request	拉取请求	プルリクエスト	풀 리퀘스트	Pull request	Pull request	Pull request	Пул-реквест	طلب سحب
+Push	推送	プッシュ	푸시	Push	Push	Push	Отправить изменения	دفع
+QQ	QQ	QQ	QQ	QQ	QQ	QQ	QQ	QQ
+Question	问题	質問	질문	Pregunta	Question	Pergunta	Вопрос	سؤال
+Queue	排队	キュー	대기열	Poner en cola	Mettre en file d'attente	Fila	Очередь	إضافة إلى قائمة الانتظار
+Quit Ait	退出 Ait	Ait を終了	Ait 종료	Salir de Ait	Quitter Ait	Sair do Ait	Выйти из Ait	إنهاء Ait
+Read-only	只读	読み取り専用	읽기 전용	Solo lectura	Lecture seule	Somente leitura	Только чтение	للقراءة فقط
+Read-only session	只读会话	読み取り専用セッション	읽기 전용 세션	Sesión de solo lectura	Session en lecture seule	Sessão somente leitura	Сеанс только для чтения	جلسة للقراءة فقط
+Ready for review	待查看	確認待ち	검토 대기	Por revisar	À consulter	Para revisar	К просмотру	للمراجعة
+Reasoning	推理	推論	추론	Razonamiento	Raisonnement	Raciocínio	Рассуждение	الاستدلال
+Rebase	变基	リベース	리베이스	Rebasar	Rebaser	Fazer rebase	Перебазировать	إعادة التأسيس
+Receiving objects	正在接收对象	オブジェクトを受信中	개체 수신 중	Recibiendo objetos	Réception des objets	Recebendo objetos	Получение объектов	جارٍ استلام العناصر
+Recently updated	最近更新	更新が新しい順	최근 업데이트순	Actualizadas recientemente	Mises à jour récentes	Atualizadas recentemente	Недавно обновлённые	المحدّثة مؤخرًا
+Reconnect	重新连接	再接続	다시 연결	Reconectar	Se reconnecter	Reconectar	Переподключиться	إعادة الاتصال
+Reconnecting	正在重新连接主机	ホストに再接続中	호스트에 다시 연결하는 중	Reconectando al host	Reconnexion à l’hôte	Reconectando ao host	Повторное подключение к хосту	جارٍ إعادة الاتصال بالمضيف
+Reconnecting…	正在重新连接主机…	ホストに再接続中…	호스트에 다시 연결하는 중…	Reconectando al host…	Reconnexion à l’hôte…	Reconectando ao host…	Повторное подключение к хосту…	جارٍ إعادة الاتصال بالمضيف…
+Redo	重做	やり直す	다시 실행	Rehacer	Rétablir	Refazer	Повторить	إعادة
+Refresh	刷新	更新	새로 고침	Actualizar	Actualiser	Atualizar	Обновить	تحديث
+Refresh limits	刷新限额	上限を更新	한도 새로 고침	Actualizar límites	Actualiser les limites	Atualizar limites	Обновить лимиты	تحديث الحدود
+Refresh panel	刷新面板	パネルを更新	패널 새로 고침	Actualizar panel	Actualiser le panneau	Atualizar painel	Обновить панель	تحديث اللوحة
+Reload	重新加载	再読み込み	새로고침	Recargar	Recharger	Recarregar	Перезагрузить	إعادة التحميل
+Reload agent	重新加载 Agent	エージェントを再読み込み	에이전트 다시 로드	Recargar agente	Recharger l'agent	Recarregar agente	Перезагрузить агента	إعادة تحميل الوكيل
+Reload from host	从主机重新加载	ホストから再読み込み	호스트에서 다시 로드	Volver a cargar desde el host	Recharger depuis l’hôte	Recarregar do host	Перезагрузить с хоста	إعادة التحميل من المضيف
+Reloaded agent	已重新加载 Agent	エージェントを再読み込みしました	에이전트를 다시 로드했습니다	Agente recargado	Agent rechargé	Agente recarregado	Агент перезагружен	تمت إعادة تحميل الوكيل
+Remote daemon	远程守护进程	リモートデーモン	원격 데몬	Daemon remoto	Service distant	Daemon remoto	Удалённая служба	الخدمة البعيدة
+Remove	移除	削除	제거	Eliminar	Retirer	Remover	Удалить	إزالة
+Remove bot	移除 Bot	Bot を削除	Bot 제거	Quitar Bot	Supprimer le Bot	Remover Bot	Удалить Бота	إزالة Bot
+Remove deselected skills?	移除取消勾选的技能？	選択を外したスキルを削除しますか？	선택 해제한 스킬을 제거할까요?	¿Eliminar las habilidades deseleccionadas?	Supprimer les compétences décochées ?	Remover as skills desmarcadas?	Удалить снятые навыки?	إزالة المهارات غير المحددة؟
+Remove project	移除项目	プロジェクトを削除	프로젝트 제거	Eliminar proyecto	Supprimer le projet	Remover projeto	Удалить проект	إزالة المشروع
+Remove project?	移除项目？	プロジェクトを削除しますか？	프로젝트를 제거할까요?	¿Quitar proyecto?	Supprimer le projet ?	Remover projeto?	Удалить проект?	هل تريد إزالة المشروع؟
+Rename	重命名	名前を変更	이름 변경	Renombrar	Renommer	Renomear	Переименовать	إعادة تسمية
+Rename agent	重命名 Agent	エージェントの名前を変更	에이전트 이름 변경	Cambiar nombre del agente	Renommer l'agent	Renomear agente	Переименовать агента	إعادة تسمية الوكيل
+Rename project	重命名项目	プロジェクト名を変更	프로젝트 이름 변경	Cambiar nombre del proyecto	Renommer le projet	Renomear projeto	Переименовать проект	إعادة تسمية المشروع
+Rename terminal	重命名终端	ターミナルの名前を変更	터미널 이름 변경	Cambiar nombre de terminal	Renommer le terminal	Renomear terminal	Переименовать терминал	إعادة تسمية الطرفية
+Rename workspace	重命名工作区	ワークスペースの名前を変更	워크스페이스 이름 변경	Cambiar nombre del espacio de trabajo	Renommer l'espace de travail	Renomear workspace	Переименовать рабочее пространство	إعادة تسمية مساحة العمل
+Reopen	重新打开	再開	다시 열기	Reabrir	Rouvrir	Reabrir	Открыть снова	إعادة الفتح
+Replace in File…	在文件中替换…	ファイル内で置換…	파일에서 바꾸기…	Reemplazar en el archivo…	Remplacer dans le fichier…	Substituir no arquivo…	Заменить в файле…	استبدال في الملف…
+Repository	仓库	リポジトリ	저장소	Repositorio	Dépôt	Repositório	Репозиторий	المستودع
+Reset	重置	リセット	재설정	Restablecer	Réinitialiser	Redefinir	Сбросить	إعادة تعيين
+Reset all shortcuts	重置所有快捷键	ショートカットをすべてリセット	모든 단축키 재설정	Restablecer todos los atajos	Réinitialiser les raccourcis	Redefinir todos os atalhos	Сбросить все сочетания	إعادة تعيين كل الاختصارات
+Reset to default	重置为默认	デフォルトに戻す	기본값으로 재설정	Restablecer al valor predeterminado	Rétablir la valeur par défaut	Redefinir para o padrão	Восстановить значение по умолчанию	إعادة الضبط إلى الافتراضي
+Resolving deltas	正在解析差异	差分を解決中	델타 해결 중	Resolviendo diferencias	Résolution des différences	Resolvendo diferenças	Разрешение различий	جارٍ حل الفروقات
+Restart	重启	再起動	재시작	Reiniciar	Redémarrer	Reiniciar	Перезапустить	إعادة التشغيل
+Restart…	重启…	再起動…	재시작…	Reiniciar…	Redémarrer…	Reiniciar…	Перезапустить…	إعادة التشغيل…
+Restore	恢复	復元	복원	Restaurar	Restaurer	Restaurar	Восстановить	استعادة
+Restore defaults	恢复默认设置	初期設定に戻す	기본값 복원	Restaurar valores predeterminados	Rétablir les valeurs par défaut	Restaurar padrões	Восстановить настройки	استعادة الإعدادات الافتراضية
+Resume	恢复	再開	다시 시작	Reanudar	Reprendre	Retomar	Возобновить	استئناف
+Retry	重试	再試行	다시 시도	Reintentar	Réessayer	Tentar novamente	Повторить	أعد المحاولة
+Retry connection	重试连接	接続を再試行	연결 다시 시도	Reintentar conexión	Réessayer la connexion	Tentar novamente	Повторить подключение	إعادة محاولة الاتصال
+Retry request	重试请求	リクエストを再試行	요청 다시 시도	Reintentar solicitud	Réessayer la demande	Tentar novamente	Повторить запрос	إعادة محاولة الطلب
+Return to workspace	返回工作区	ワークスペースに戻る	작업 공간으로 돌아가기	Volver al espacio de trabajo	Retour à l’espace de travail	Voltar ao espaço de trabalho	Вернуться к рабочему пространству	العودة إلى مساحة العمل
+Reveal in file manager	在文件管理器中打开	ファイルマネージャーで開く	파일 관리자에서 열기	Abrir en el administrador de archivos	Ouvrir dans le gestionnaire de fichiers	Abrir no gerenciador de arquivos	Открыть в файловом менеджере	فتح في مدير الملفات
+Reveal in file tree	在文件树中显示	ファイルツリーに表示	파일 트리에 표시	Mostrar en el árbol de archivos	Afficher dans l’arborescence	Mostrar na árvore de arquivos	Показать в дереве файлов	إظهار في شجرة الملفات
+Review	审查	レビュー	리뷰	Revisión	Revue	Revisão	Ревью	مراجعة
+Review comment	审查评论	レビューコメント	리뷰 댓글	Comentario de revisión	Commentaire de revue	Comentário de revisão	Комментарий к ревью	تعليق المراجعة
+Review settings	检查设置	設定を確認	설정 확인	Revisar configuración	Vérifier les paramètres	Revisar configurações	Проверить настройки	مراجعة الإعدادات
+Rewind to this message	回退到此消息	このメッセージに巻き戻す	이 메시지로 되감기	Rebobinar a este mensaje	Revenez à ce message	Voltar para esta mensagem	Вернуться к этому сообщению	الترجيع إلى هذه الرسالة
+Rotate secret	更换密钥	新しいシークレットを作成	새 시크릿 만들기	Crear nuevo secreto	Créer un nouveau secret	Criar novo segredo	Создать новый секрет	إنشاء سر جديد
+Run	运行	実行	실행	Ejecutar	Exécuter	Executar	Запустить	تشغيل
+Run agent prompts on a timetable.	按计划运行 Agent 提示词。	スケジュールに従ってエージェントに指示を送信します。	일정에 따라 에이전트 프롬프트를 실행합니다.	Ejecuta instrucciones del agente según un horario.	Planifiez les instructions envoyées aux agents.	Agende a execução de prompts dos agentes.	Запускайте запросы к агентам по расписанию.	شغّل تعليمات الوكيل وفق جدول زمني.
+Run command?	运行命令吗？	コマンドを実行しますか？	명령을 실행할까요?	¿Ejecutar el comando?	Exécuter la commande ?	Executar o comando?	Выполнить команду?	تشغيل الأمر؟
+Run history	运行历史	実行履歴	실행 기록	Historial de ejecuciones	Historique des exécutions	Histórico de execuções	История запусков	سجل التشغيل
+Run now	立即运行	今すぐ実行	지금 실행	Ejecutar ahora	Exécuter maintenant	Executar agora	Запустить сейчас	تشغيل الآن
+Running	运行中	実行中	실행 중	En curso	En cours	Em execução	Выполняется	قيد التشغيل
+Run…	运行…	実行…	실행…	Ejecutar…	Exécuter…	Executar…	Запустить…	تشغيل…
+SSH connection	SSH 连接	SSH 接続	SSH 연결	Conexión SSH	Connexion SSH	Conexão SSH	SSH-подключение	اتصال SSH
+Sandboxed worktree	沙箱化工作树	サンドボックス化ワークツリー	샌드박스 워크트리	Worktree aislado	Worktree isolé	Worktree isolado	Изолированный worktree	شجرة عمل معزولة
+Save	保存	保存	저장	Guardar	Enregistrer	Salvar	Сохранить	حفظ
+Save a copy…	保存副本…	コピーを保存…	사본 저장…	Guardar una copia…	Enregistrer une copie…	Salvar uma cópia…	Сохранить копию…	حفظ نسخة…
+Save file or notepad	保存文件或记事本	ファイルまたはメモを保存	파일 또는 메모장 저장	Guardar archivo o notas	Enregistrer le fichier ou les notes	Salvar arquivo ou notas	Сохранить файл или блокнот	حفظ الملف أو المفكرة
+Saving…	正在保存…	保存中…	저장 중…	Guardando…	Enregistrement…	Salvando…	Сохранение…	جارٍ الحفظ…
+Scan QR code	扫码	QR コードをスキャン	QR 코드 스캔	Escanear código QR	Scanner le code QR	Ler código QR	Сканировать QR-код	مسح رمز QR
+Schedules	计划	スケジュール	일정	Programaciones	Planifications	Agendamentos	Расписания	الجداول
+Script name	脚本名称	スクリプト名	스크립트 이름	Nombre del script	Nom du script	Nome do script	Название скрипта	اسم البرنامج النصي
+Scripts	脚本	スクリプト	스크립트	Scripts	Scripts	Scripts	Скрипты	البرامج النصية
+Scroll to bottom	滚动到底部	下にスクロール	맨 아래로 스크롤	Desplazarse hacia abajo	Faire défiler vers le bas	Rolar para o fim	Прокрутить вниз	قم بالتمرير إلى الأسفل
+Search	搜索	検索	검색	Buscar	Rechercher	Buscar	Поиск	بحث
+Search Conversations…	搜索对话…	会話を検索…	대화 검색…	Buscar conversaciones…	Rechercher des conversations…	Pesquisar conversas…	Поиск по диалогам…	البحث في المحادثات…
+Search GitHub	搜索 GitHub	GitHub を検索	GitHub 검색	Buscar en GitHub	Rechercher sur GitHub	Pesquisar no GitHub	Поиск на GitHub	بحث في GitHub
+Search GitHub using the host’s account…	使用主机账户搜索 GitHub…	ホストのアカウントで GitHub を検索…	호스트 계정으로 GitHub 검색…	Buscar en GitHub con la cuenta del host…	Rechercher dans GitHub avec le compte de l’hôte…	Buscar no GitHub com a conta do host…	Поиск в GitHub через аккаунт хоста…	ابحث في GitHub بحساب المضيف…
+Search conversations	搜索对话	会話を検索	대화 검색	Buscar conversaciones	Rechercher des conversations	Pesquisar conversas	Поиск по диалогам	البحث في المحادثات
+Search local and remote branches…	搜索本地和远程分支…	ローカルとリモートのブランチを検索…	로컬 및 원격 브랜치 검색…	Buscar ramas locales y remotas…	Rechercher des branches locales et distantes…	Buscar branches locais e remotas…	Поиск локальных и удалённых веток…	ابحث في الفروع المحلية والبعيدة…
+Search native sessions…	搜索原生会话…	ネイティブセッションを検索…	네이티브 세션 검색…	Buscar sesiones nativas…	Rechercher des sessions natives…	Buscar sessões nativas…	Поиск нативных сессий…	البحث عن جلسات أصلية…
+Search the host or enter a full folder path…	在主机上搜索或输入完整文件夹路径…	ホストを検索するかフォルダのフルパスを入力…	호스트에서 검색하거나 폴더의 전체 경로 입력…	Busca en el host o escribe la ruta completa…	Recherchez sur l’hôte ou saisissez le chemin complet…	Busque no host ou digite o caminho completo…	Найдите папку на хосте или введите полный путь…	ابحث في المضيف أو أدخل مسار المجلد الكامل…
+Searching…	正在搜索…	検索中…	검색 중…	Buscando…	Recherche…	Buscando…	Идет поиск…	جارٍ البحث…
+Select All	全选	すべて選択	모두 선택	Seleccionar todo	Tout sélectionner	Selecionar tudo	Выбрать все	تحديد الكل
+Send	发送	送信	보내기	Enviar	Envoyer	Enviar	Отправить	إرسال
+Send a message to this agent.	向此 Agent 发送消息。	このエージェントにメッセージを送信します。	이 에이전트에 메시지를 보내세요.	Envía un mensaje a este agente.	Envoyez un message à cet agent.	Envie uma mensagem a este agente.	Отправьте сообщение этому агенту.	أرسل رسالة إلى هذا الوكيل.
+Send after this turn finishes	本轮结束后发送	現在のターンが完了したら送信	현재 턴이 끝나면 전송	Enviar al terminar el turno	Envoyer à la fin du tour	Enviar ao fim da rodada	Отправить после завершения хода	الإرسال بعد انتهاء هذه الجولة
+Send answer	发送回答	回答を送信	답변 보내기	Enviar respuesta	Envoyer la réponse	Enviar resposta	Отправить ответ	إرسال الإجابة
+Send on Enter	按 Enter 发送	Enter で送信	Enter로 전송	Enviar con Intro	Envoyer avec Entrée	Enviar com Enter	Отправка по Enter	إرسال بمفتاح Enter
+Sending…	正在发送…	送信中…	보내는 중…	Enviando…	Envoi…	Enviando…	Отправка…	جارٍ الإرسال…
+Services	服务	サービス	서비스	Servicios	Services	Serviços	Сервисы	الخدمات
+Session ID	会话 ID	セッション ID	세션 ID	ID de sesión	ID de session	ID da sessão	ID сессии	معرّف الجلسة
+Session preview	会话预览	セッションプレビュー	세션 미리보기	Vista previa de la sesión	Aperçu de la session	Prévia da sessão	Предпросмотр сессии	معاينة الجلسة
+Set up bot	设置 Bot	Bot を設定	Bot 설정	Configurar Bot	Configurer le Bot	Configurar Bot	Настроить Бота	إعداد Bot
+Settings	设置	設定	설정	Ajustes	Réglages	Configurações	Настройки	الإعدادات
+Settings…	设置…	設定…	설정…	Ajustes…	Réglages…	Configurações…	Настройки…	الإعدادات…
+Setup	安装	セットアップ	설정	Configuración	Installation	Configuração	Настройка	الإعداد
+Shared notepad	共享工作区笔记	共有ワークスペースノート	공유 워크스페이스 노트	Notas compartidas del espacio de trabajo	Notes partagées de l’espace de travail	Notas compartilhadas do workspace	Общие заметки рабочего пространства	ملاحظات مساحة العمل المشتركة
+Sharing	共享	共有	공유	Compartir	Partage	Compartilhamento	Общий доступ	المشاركة
+Shift + Enter for a new line	Shift + Enter 换行	Shift + Enter で改行	Shift + Enter로 줄 바꿈	Mayús + Intro para saltar línea	Maj + Entrée pour aller à la ligne	Shift + Enter para nova linha	Shift + Enter для новой строки	Shift + Enter لسطر جديد
+Show Ait	显示 Ait	Ait を表示	Ait 표시	Mostrar Ait	Afficher Ait	Mostrar Ait	Показать Ait	إظهار Ait
+Show Changes	显示更改	変更を表示	변경 사항 표시	Mostrar cambios	Afficher les modifications	Mostrar alterações	Показать изменения	عرض التغييرات
+Show Files	显示文件	ファイルを表示	파일 표시	Mostrar archivos	Afficher les fichiers	Mostrar arquivos	Показать файлы	عرض الملفات
+Show QR code	显示二维码	QR コードを表示	QR 코드 표시	Mostrar código QR	Afficher le code QR	Mostrar código QR	Показать QR-код	عرض رمز QR
+Show changes	显示更改	変更を表示	변경 사항 표시	Mostrar cambios	Afficher les modifications	Mostrar alterações	Показать изменения	عرض التغييرات
+Show full request	显示完整请求	リクエスト全体を表示	전체 요청 보기	Mostrar solicitud completa	Afficher la demande complète	Mostrar pedido completo	Показать весь запрос	عرض الطلب كاملًا
+Show hidden files	显示隐藏文件	隠しファイルを表示	숨겨진 파일 표시	Mostrar archivos ocultos	Afficher les fichiers cachés	Mostrar arquivos ocultos	Показать скрытые файлы	إظهار الملفات المخفية
+Show keyboard shortcuts	显示键盘快捷键	キーボードショートカットを表示	키보드 단축키 표시	Mostrar atajos de teclado	Afficher les raccourcis clavier	Mostrar atalhos de teclado	Показать сочетания клавиш	إظهار اختصارات لوحة المفاتيح
+Show title and branch	显示标题和分支	タイトルとブランチを表示	제목 및 브랜치 표시	Mostrar título y rama	Afficher le titre et la branche	Mostrar título e branch	Показать заголовок и ветку	إظهار العنوان والفرع
+Show whitespace	显示空白差异	空白を表示	공백 표시	Mostrar espacios en blanco	Afficher les espaces	Mostrar espaços em branco	Показать пробельные изменения	إظهار المسافة البيضاء
+Show workspace files	显示文件	ファイルを表示	파일 표시	Mostrar archivos	Afficher les fichiers	Mostrar arquivos	Показать файлы	عرض الملفات
+Side question	旁支问题	サイド質問	사이드 질문	Pregunta lateral	Question secondaire	Pergunta paralela	Дополнительный вопрос	سؤال جانبي
+Side questions	旁支问答	補助チャット	보조 대화	Conversación paralela	Conversation parallèle	Conversa paralela	Параллельный диалог	محادثة جانبية
+Sidebar and panel widths	侧边栏和面板宽度	サイドバーとパネルの幅	사이드바 및 패널 너비	Ancho de la barra lateral y del panel	Largeur du panneau et de la barre latérale	Largura do painel e da barra lateral	Ширина боковых панелей	عرض الشريط الجانبي واللوحة
+Sign in	登录	サインイン	로그인	Iniciar sesión	Se connecter	Entrar	Войти	تسجيل الدخول
+Sign out	退出登录	サインアウト	로그아웃	Cerrar sesión	Se déconnecter	Sair	Выйти	تسجيل الخروج
+Smaller text	缩小字号	文字を小さく	글자 작게	Reducir texto	Réduire le texte	Diminuir texto	Уменьшить текст	تصغير النص
+Sort by modified date	按修改日期排序	更新日順	수정일순 정렬	Ordenar por fecha de modificación	Trier par date de modification	Ordenar por data de modificação	По дате изменения	ترتيب حسب تاريخ التعديل
+Sort by name	按名称排序	名前順	이름순 정렬	Ordenar por nombre	Trier par nom	Ordenar por nome	По имени	ترتيب حسب الاسم
+Sort by size	按大小排序	サイズ順	크기순 정렬	Ordenar por tamaño	Trier par taille	Ordenar por tamanho	По размеру	ترتيب حسب الحجم
+Source	来源	呼び出し元	소스	Origen	Source	Origem	Источник	المصدر
+Split Terminal Down	向下拆分窗格	下にペインを分割	창을 아래로 분할	Dividir panel hacia abajo	Diviser le volet vers le bas	Dividir painel abaixo	Разделить панель вниз	تقسيم الجزء لأسفل
+Split Terminal Right	向右拆分窗格	右にペインを分割	창을 오른쪽으로 분할	Dividir panel a la derecha	Diviser le volet à droite	Dividir painel à direita	Разделить панель справа	تقسيم الجزء إلى اليمين
+Split pane down	向下拆分窗格	下にペインを分割	창을 아래로 분할	Dividir panel hacia abajo	Diviser le volet vers le bas	Dividir painel abaixo	Разделить панель вниз	تقسيم الجزء لأسفل
+Split pane right	向右拆分窗格	右にペインを分割	창을 오른쪽으로 분할	Dividir panel a la derecha	Diviser le volet à droite	Dividir painel à direita	Разделить панель справа	تقسيم الجزء إلى اليمين
+Split terminal down	向下拆分窗格	下にペインを分割	창을 아래로 분할	Dividir panel hacia abajo	Diviser le volet vers le bas	Dividir painel abaixo	Разделить панель вниз	تقسيم الجزء لأسفل
+Split terminal right	向右拆分窗格	右にペインを分割	창을 오른쪽으로 분할	Dividir panel a la derecha	Diviser le volet à droite	Dividir painel à direita	Разделить панель справа	تقسيم الجزء إلى اليمين
+Start a local Ait host or connect to a host with its address and token.	启动本地 Ait 主机，或使用地址和令牌连接主机。	ローカルの Ait ホストを起動するか、アドレスとトークンでホストに接続してください。	로컬 Ait 호스트를 시작하거나 주소와 토큰으로 호스트에 연결하세요.	Inicia un host local de Ait o conéctate a un host con su dirección y token.	Démarrez un hôte Ait local ou connectez-vous à un hôte avec son adresse et son jeton.	Inicie um host local do Ait ou conecte-se a um host usando o endereço e o token.	Запустите локальный хост Ait или подключитесь к хосту с помощью его адреса и токена.	شغّل مضيف Ait محليًا أو اتصل بمضيف باستخدام عنوانه ورمز الوصول.
+Start a terminal	启动终端	ターミナルを起動	터미널 시작	Iniciar terminal	Lancer un terminal	Iniciar terminal	Запустить терминал	تشغيل طرفية
+Start an agent or adjust the filters.	启动 Agent 或调整筛选条件。	エージェントを起動するか、フィルターを調整してください。	에이전트를 시작하거나 필터를 변경하세요.	Inicia un agente o ajusta los filtros.	Lancez un agent ou modifiez les filtres.	Inicie um agente ou ajuste os filtros.	Запустите агента или измените фильтры.	شغّل وكيلًا أو عدّل عوامل التصفية.
+Start an agent…	启动 Agent…	エージェントを起動…	에이전트 시작…	Iniciar agente…	Lancer un agent…	Iniciar agente…	Запустить агента…	تشغيل وكيل…
+Start dictation	开始听写	音声入力を開始	받아쓰기 시작	Iniciar dictado	Démarrer la dictée	Iniciar ditado	Начать диктовку	بدء الإملاء
+Start pairing	开始配对	ペアリングを開始	페어링 시작	Iniciar vinculación	Lancer l’association	Iniciar pareamento	Начать привязку	بدء الإقران
+Start the conversation	开始对话	会話を開始	대화 시작	Iniciar conversación	Démarrer la conversation	Iniciar conversa	Начать диалог	بدء المحادثة
+Starting	正在启动	開始中	시작 중	Iniciando	Démarrage	Iniciando	Запуск	جارٍ البدء
+Status language	状态语言	ステータスの言語	상태 언어	Idioma del estado	Langue du statut	Idioma do status	Язык статуса	لغة الحالة
+Steer	引导	指示	지시	Dirigir	Orienter	Orientar	Направить	توجيه
+Stop	停止	停止	중지	Detener	Arrêter	Parar	Остановить	إيقاف
+Stop subagent	停止子 Agent	サブエージェントを停止	하위 에이전트 중지	Detener subagente	Arrêter le sous-agent	Parar subagente	Остановить субагента	إيقاف الوكيل الفرعي
+Stop the current turn and send	停止当前轮次并发送	現在のターンを中止して送信	현재 턴을 중단하고 전송	Detener el turno y enviar	Interrompre le tour et envoyer	Interromper a rodada e enviar	Остановить ход и отправить	إيقاف الجولة الحالية والإرسال
+Stop turn	停止本轮	ターンを停止	턴 중지	Detener turno	Arrêter le tour	Parar rodada	Остановить ход	إيقاف الجولة
+Stop…	停止…	停止…	중지…	Detener…	Arrêter…	Parar…	Остановить…	إيقاف…
+Subagent controls	子 Agent 控制	サブエージェントの操作	하위 에이전트 제어	Controles del subagente	Contrôles du sous-agent	Controles do subagente	Управление субагентом	عناصر تحكم الوكيل الفرعي
+Subagents	子智能体	サブエージェント	하위 에이전트	Subagentes	Sous-agents	Subagentes	Субагенты	الوكلاء الفرعيون
+Submit selection	提交选择	選択を送信	선택 항목 제출	Enviar selección	Envoyer la sélection	Enviar seleção	Отправить выбранное	إرسال الاختيار
+Switch branch	切换分支	ブランチを切り替え	브랜치 전환	Cambiar de rama	Changer de branche	Trocar branch	Сменить ветку	تبديل الفرع
+Switch branch…	切换分支…	ブランチを切り替え…	브랜치 전환…	Cambiar de rama…	Changer de branche…	Trocar branch…	Сменить ветку…	تبديل الفرع…
+Switch host	切换主机	ホストを切り替え	호스트 전환	Cambiar de host	Changer d'hôte	Trocar host	Сменить хост	تبديل المضيف
+Switch host…	切换主机…	ホストを切り替え…	호스트 전환…	Cambiar de host…	Changer d'hôte…	Trocar host…	Сменить хост…	تبديل المضيف…
+System	系统	システム	시스템	Sistema	Système	Sistema	Как в системе	نظام
+System prompt	系统提示词	システムプロンプト	시스템 프롬프트	Prompt del sistema	Invite système	Prompt do sistema	Системный промпт	مطالبة النظام
+Tab actions	标签页操作	タブ操作	탭 작업	Acciones de pestaña	Actions de l’onglet	Ações da aba	Действия с вкладкой	إجراءات علامة التبويب
+Task Board	任务看板	タスクボード	작업 보드	Tablero de tareas	Tableau des tâches	Quadro de tarefas	Доска задач	لوحة المهام
+Task board	任务看板	タスクボード	작업 보드	Tablero de tareas	Tableau des tâches	Quadro de tarefas	Доска задач	لوحة المهام
+Task details	任务详情	タスクの詳細	작업 세부 정보	Detalles de la tarea	Détails de la tâche	Detalhes da tarefa	Сведения о задаче	تفاصيل المهمة
+Tasks	任务	タスク	작업	Tareas	Tâches	Tarefas	Задачи	المهام
+Teardown	清理	削除時	정리	Desmontaje	Démontage	Desmontagem	Удаление	هدم
+Telegram	Telegram	Telegram	Telegram	Telegram	Telegram	Telegram	Telegram	Telegram
+Terminal	终端	ターミナル	터미널	Terminal	Terminal	Terminal	Терминал	الطرفية
+Terminal agent hooks	终端 Agent 钩子	ターミナルエージェントのフック	터미널 에이전트 훅	Hooks del agente de terminal	Hooks de l’agent de terminal	Hooks do agente de terminal	Хуки агентов терминала	خطافات وكيل الطرفية
+Terminal profiles	终端配置	ターミナルプロファイル	터미널 프로필	Perfiles de terminal	Profils de terminal	Perfis de terminal	Профили терминала	ملفات تعريف الطرفية
+Terminal scrollback	终端回滚	ターミナルスクロールバック	터미널 스크롤백	Historial de terminal	Défilement du terminal	Scrollback do terminal	Буфер прокрутки терминала	سجل التمرير في الطرفية
+Title	标题	タイトル	제목	Título	Titre	Título	Заголовок	العنوان
+Toggle Both Sidebars	切换两侧边栏	両方のサイドバーを切り替え	양쪽 사이드바 토글	Alternar ambas barras laterales	Basculer les deux barres latérales	Alternar ambas as barras laterais	Переключить обе боковые панели	تبديل كلا الشريطين الجانبيين
+Toggle Focus Mode	切换专注模式	フォーカスモードを切り替え	집중 모드 토글	Alternar modo de enfoque	Basculer le mode concentration	Alternar modo de foco	Переключить режим фокусировки	تبديل وضع التركيز
+Toggle Markdown preview	切换 Markdown 预览	Markdown プレビューの切り替え	Markdown 미리보기 전환	Alternar vista previa de Markdown	Afficher ou masquer l’aperçu Markdown	Alternar prévia de Markdown	Переключить просмотр Markdown	تبديل معاينة Markdown
+Toggle Sidebar	切换侧边栏	サイドバーを切り替え	사이드바 토글	Alternar barra lateral	Basculer la barre latérale	Alternar barra lateral	Переключить боковую панель	تبديل الشريط الجانبي
+Toggle Workspace Panel	切换工作区面板	ワークスペースパネルの表示切替	작업 공간 패널 전환	Alternar panel de trabajo	Afficher ou masquer le panneau	Alternar painel de trabalho	Переключить панель рабочей области	تبديل لوحة مساحة العمل
+Toggle both sidebars	切换两侧边栏	両方のサイドバーを切り替え	양쪽 사이드바 토글	Alternar ambas barras laterales	Basculer les deux barres latérales	Alternar ambas as barras laterais	Переключить обе боковые панели	تبديل كلا الشريطين الجانبيين
+Toggle focus mode	切换专注模式	フォーカスモードを切り替え	집중 모드 토글	Alternar modo de enfoque	Basculer le mode concentration	Alternar modo de foco	Переключить режим фокусировки	تبديل وضع التركيز
+Toggle sidebar	切换侧边栏	サイドバーを切り替え	사이드바 토글	Alternar barra lateral	Basculer la barre latérale	Alternar barra lateral	Переключить боковую панель	تبديل الشريط الجانبي
+Toggle workspace panel	切换工作区面板	ワークスペースパネルの表示切替	작업 공간 패널 전환	Alternar panel de trabajo	Afficher ou masquer le panneau	Alternar painel de trabalho	Переключить панель рабочей области	تبديل لوحة مساحة العمل
+Token usage	Token 用量	トークン使用量	토큰 사용량	Uso de tokens	Consommation de jetons	Uso de tokens	Расход токенов	استخدام الرموز
+Type to filter…	输入以筛选…	入力して絞り込む…	입력하여 필터링…	Escribe para filtrar…	Saisissez du texte pour filtrer…	Digite para filtrar…	Введите фильтр…	اكتب للتصفية…
+Unavailable	暂不可用	利用できません	사용할 수 없음	No disponible	Indisponible	Indisponível	Недоступно	غير متاح
+Uncommitted	未提交	未コミット	커밋 전	Sin confirmar	Non validées	Sem commit	Без коммита	غير مثبّتة
+Undo	撤销	取り消す	실행 취소	Deshacer	Annuler	Desfazer	Отменить	تراجع
+Uninstall	卸载	アンインストール	제거	Desinstalar	Désinstaller	Desinstalar	Удалить	إلغاء التثبيت
+Unknown	未知	不明	알 수 없음	Desconocido	Inconnu	Desconhecido	Неизвестно	مجهول
+Unlimited	不限	無制限	무제한	sin límite	illimitées	ilimitadas	без ограничений	غير محدود
+Unpin workspace	取消固定工作区	固定を解除	작업 공간 고정 해제	Desfijar espacio	Détacher l’espace	Desafixar espaço	Открепить пространство	إلغاء تثبيت مساحة العمل
+Unread	未读	未読	읽지 않음	Sin leer	Non lu	Não lido	Непрочитанные	غير مقروء
+Untitled session	未命名会话	無題のセッション	제목 없는 세션	Sesión sin título	Session sans titre	Sessão sem título	Сессия без названия	جلسة بلا عنوان
+Up to date	已是最新	最新	최신 상태	Actualizada	À jour	Atualizado	Актуально	محدَّث
+Upload project icon…	上传项目图标…	プロジェクトアイコンをアップロード…	프로젝트 아이콘 업로드…	Subir icono del proyecto…	Importer l’icône du projet…	Enviar ícone do projeto…	Загрузить значок проекта…	رفع أيقونة المشروع…
+Usage	用量	使用量	사용량	Uso	Utilisation	Uso	Использование	الاستخدام
+Use automatic icon	使用自动	自動を使う	자동 사용	Usar automático	Utiliser l'automatique	Usar automático	Использовать автоматический значок	استخدام التلقائي
+Use branch name as title	用分支名作标题	ブランチ名をタイトルに使用	브랜치 이름을 제목으로 사용	Usar el nombre de la rama como título	Utiliser le nom de branche comme titre	Usar o nome da branch como título	Название ветки вместо заголовка	استخدام اسم الفرع كعنوان
+Use local host	使用本地主机	ローカルホストを使う	로컬 호스트 사용	Usar host local	Utiliser l’hôte local	Usar host local	Использовать локальный хост	استخدام المضيف المحلي
+Use the connection from AIT_GPUI_URL	使用 AIT_GPUI_URL 指定的连接	AIT_GPUI_URL で指定した接続を使う	AIT_GPUI_URL에 지정된 연결 사용	Usar la conexión de AIT_GPUI_URL	Utiliser la connexion définie par AIT_GPUI_URL	Usar a conexão de AIT_GPUI_URL	Подключиться по адресу из AIT_GPUI_URL	استخدام الاتصال المحدد في AIT_GPUI_URL
+Use the local daemon	使用本地守护进程	ローカルのデーモンを使う	로컬 데몬 사용	Usar el servicio local	Utiliser le service local	Usar o serviço local	Использовать локальную службу	استخدام الخدمة المحلية
+View	视图	表示	보기	Ver	Affichage	Exibir	Вид	عرض
+View source	查看源码	ソースを表示	소스 보기	Ver código fuente	Voir la source	Ver código-fonte	Исходный код	عرض المصدر
+Waiting for confirmation	等待确认	確認待ち	확인 대기 중	Esperando confirmación	En attente de confirmation	Aguardando confirmação	Ожидание подтверждения	بانتظار التأكيد
+Waiting for the first response.	正在等待首次响应。	最初の応答を待っています。	첫 응답을 기다리는 중입니다.	Esperando la primera respuesta.	En attente de la première réponse.	Aguardando a primeira resposta.	Ожидание первого ответа.	بانتظار الرد الأول.
+WeChat	微信	WeChat	WeChat	WeChat	WeChat	WeChat	WeChat	WeChat
+Webhook	Webhook	Webhook	Webhook	Webhook	Webhook	Webhook	Webhook	Webhook
+Webhook URL	Webhook URL	Webhook URL	Webhook URL	URL del webhook	URL du webhook	URL do webhook	URL вебхука	رابط Webhook
+Welcome to Ait	欢迎使用 Ait	Aitへようこそ	Ait에 오신 것을 환영합니다	Bienvenido a Ait	Bienvenue sur Ait	Bem-vindo ao Ait	Добро пожаловать в Ait	مرحبا بكم في Ait
+What can I help with?	有什么可以帮你？	何をお手伝いしましょうか？	무엇을 도와드릴까요?	¿En qué puedo ayudarte?	Comment puis-je vous aider ?	Como posso ajudar?	Чем могу помочь?	كيف أساعدك؟
+What should the agent work on?	要让 Agent 做什么？	エージェントに何を依頼しますか？	에이전트에게 무엇을 맡길까요?	¿En qué debe trabajar el agente?	Que doit faire l’agent ?	Qual deve ser a tarefa do agente?	Какую задачу дать агенту?	ما المهمة التي تريد من الوكيل تنفيذها؟
+What should this subagent do next?	这个子 Agent 接下来应该做什么？	このサブエージェントに次に何をさせますか？	이 하위 에이전트가 다음에 무엇을 해야 하나요?	¿Qué debería hacer ahora este subagente?	Que doit faire ce sous-agent ensuite ?	O que este subagente deve fazer agora?	Что этот субагент должен сделать дальше?	ما الذي ينبغي أن يفعله هذا الوكيل الفرعي بعد ذلك؟
+When the agent is busy	Agent 忙碌时	エージェントが処理中の場合	에이전트가 작업 중일 때	Si el agente está ocupado	Quand l’agent est occupé	Quando o agente está ocupado	Когда агент занят	عندما يكون الوكيل مشغولًا
+While an agent is running	Agent 运行时	エージェント実行中	에이전트 실행 중	Mientras se ejecuta un agente	Quand un agent est actif	Com um agente em execução	Когда агент работает	أثناء تشغيل الوكيل
+Working…	处理中…	処理中…	작업 중…	Trabajando…	En cours…	Trabalhando…	Работает…	جارٍ العمل…
+Workspace	工作区	ワークスペース	워크스페이스	Espacio de trabajo	Espace de travail	Workspace	Рабочее пространство	مساحة العمل
+Workspace actions	工作区操作	ワークスペースアクション	워크스페이스 작업	Acciones del espacio de trabajo	Actions de l'espace de travail	Ações do workspace	Действия рабочего пространства	إجراءات مساحة العمل
+Workspace and project options	项目和工作区	プロジェクト＆ワークスペース	프로젝트 및 워크스페이스	Proyectos y espacios de trabajo	Projets et espaces de travail	Projetos e workspaces	Проекты и рабочие пространства	المشاريع ومساحات العمل
+Workspace archived	工作区已归档	ワークスペースはアーカイブ済みです	워크스페이스가 보관되었습니다	Espacio de trabajo archivado	Espace de travail archivé	Workspace arquivado	Рабочая область в архиве	مساحة العمل مؤرشفة
+Workspace bot	工作区机器人	ワークスペースボット	작업 공간 봇	Bot del espacio	Bot de l’espace	Bot do espaço	Бот пространства	روبوت مساحة العمل
+Workspace created	已创建工作区	ワークスペースを作成しました	작업 공간 생성됨	Espacio creado	Espace créé	Espaço criado	Пространство создано	تم إنشاء مساحة العمل
+Workspace labels	工作区标签	ワークスペースラベル	작업 공간 레이블	Etiquetas del espacio	Étiquettes de l’espace	Etiquetas do espaço	Метки пространства	تسميات مساحة العمل
+Workspace name	工作区名称	ワークスペース名	작업 공간 이름	Nombre del espacio	Nom de l’espace	Nome do espaço	Название пространства	اسم مساحة العمل
+Workspace notepad	共享工作区笔记	共有ワークスペースノート	공유 워크스페이스 노트	Notas compartidas del espacio de trabajo	Notes partagées de l’espace de travail	Notas compartilhadas do workspace	Общие заметки рабочего пространства	ملاحظات مساحة العمل المشتركة
+Workspace preview	工作区预览	ワークスペースのプレビュー	작업 공간 미리보기	Vista previa del espacio de trabajo	Aperçu de l’espace de travail	Prévia do espaço de trabalho	Предпросмотр рабочего пространства	معاينة مساحة العمل
+Workspace setup	工作区初始化	ワークスペースセットアップ	워크스페이스 설정	Configuración del espacio de trabajo	Configuration de l'espace de travail	Configuração do workspace	Настройка рабочего пространства	إعداد مساحة العمل
+Workspace tabs	工作区标签页	ワークスペースのタブ	워크스페이스 탭	Pestañas del espacio de trabajo	Onglets de l’espace de travail	Abas do espaço de trabalho	Вкладки рабочего пространства	علامات تبويب مساحة العمل
+Workspace title	工作区标题	ワークスペースのタイトル	작업 공간 제목	Título del espacio	Titre de l’espace	Título do espaço	Заголовок пространства	عنوان مساحة العمل
+Workspaces	工作区	ワークスペース	작업 공간	Espacios de trabajo	Espaces de travail	Espaços de trabalho	Рабочие пространства	مساحات العمل
+Wrap long lines	自动换行长行	長い行を折り返す	긴 줄 줄바꿈	Ajustar líneas largas	Renvoyer les longues lignes à la ligne	Quebrar linhas longas	Перенос длинных строк	التفاف الأسطر الطويلة
+Write an answer…	输入回答…	回答を入力…	답변 작성…	Escribe una respuesta…	Rédigez une réponse…	Escreva uma resposta…	Введите ответ…	اكتب إجابة…
+Write first message…	编写首条消息…	最初のメッセージを入力…	첫 메시지 작성…	Escribir primer mensaje…	Écrire le premier message…	Escrever a primeira mensagem…	Написать первое сообщение…	كتابة الرسالة الأولى…
+You	你	あなた	나	Tú	Vous	Você	Вы	أنت
+Your answer	你的回答	回答	답변	Tu respuesta	Votre réponse	Sua resposta	Ваш ответ	إجابتك
+Your hosts	你的主机	あなたのホスト	내 호스트	Tus hosts	Vos hôtes	Seus hosts	Ваши хосты	أجهزتك المضيفة
+Your input is needed	需要你的输入	入力が必要です	입력이 필요합니다	Se necesita tu respuesta	Votre réponse est requise	Sua resposta é necessária	Требуется ваш ответ	مطلوب ردّك
+Tool access	工具权限	ツールの権限	도구 권한	Acceso a herramientas	Accès aux outils	Acesso a ferramentas	Доступ к инструментам	الوصول إلى الأدوات
+Apply to setup	应用到配置	設定に反映	설정에 적용	Aplicar a la configuración	Appliquer à la configuration	Aplicar à configuração	Применить к настройке	تطبيق على الإعداد
+Agent permission modes	Agent 权限模式	エージェントの権限モード	에이전트 권한 모드	Modos de permisos de agentes	Modes d’autorisation des agents	Modos de permissão dos agentes	Режимы разрешений агентов	أوضاع أذونات الوكلاء
+Save permissions	保存权限	権限を保存	권한 저장	Guardar permisos	Enregistrer les autorisations	Salvar permissões	Сохранить разрешения	حفظ الأذونات
+Observe	只观察	閲覧のみ	보기만	Observar	Observer	Observar	Наблюдение	مراقبة
+Manager	管理者	マネージャー	매니저	Gestor	Gestionnaire	Gestor	Менеджер	مدير
+Custom	自定义	カスタム	사용자 지정	Personalizado	Personnalisé	Personalizado	Свой набор	مخصّص
+What the Bot can do	Bot 能做什么	Bot にできること	Bot이 할 수 있는 일	Qué puede hacer el Bot	Ce que le Bot peut faire	O que o Bot pode fazer	Что может Bot	ما يستطيع Bot فعله
+Only agents the Bot started	只限 Bot 启动的	Bot が起動した Agent のみ	Bot이 시작한 Agent만	Solo agentes iniciados por el Bot	Seulement les agents lancés par le Bot	Só agentes iniciados pelo Bot	Только агенты, запущенные Bot	الوكلاء الذين بدأهم Bot فقط
+All agents	所有 Agent	すべての Agent	모든 Agent	Todos los agentes	Tous les agents	Todos os agentes	Все агенты	كل الوكلاء
+View agents, schedules and providers, and edit the notepad	查看 Agent、定时任务和服务提供方，读写工作区便签	Agent・スケジュール・プロバイダーの閲覧とメモ帳の編集	Agent, 예약 작업, 프로바이더 보기 및 메모장 편집	Ver agentes, programaciones y proveedores, y editar el bloc de notas	Voir les agents, les planifications et les fournisseurs, et modifier le bloc-notes	Ver agentes, agendamentos e provedores, e editar o bloco de notas	Просмотр агентов, расписаний и провайдеров, правка блокнота	عرض الوكلاء والمهام المجدولة والمزوّدين وتحرير المفكرة
+Create, prompt and configure agents	创建 Agent、发送指令和修改设置	Agent の作成、指示、設定	Agent 생성, 지시 및 설정	Crear, dirigir y configurar agentes	Créer, diriger et configurer les agents	Criar, orientar e configurar agentes	Создание, инструкции и настройка агентов	إنشاء الوكلاء وتوجيههم وضبطهم
+Create agents	创建 Agent	Agent の作成	Agent 생성	Crear agentes	Créer des agents	Criar agentes	Создание агентов	إنشاء الوكلاء
+Prompt and configure agents	发送指令和修改 Agent 设置	Agent への指示と設定変更	Agent 지시 및 설정 변경	Dar instrucciones a los agentes y configurarlos	Donner des instructions aux agents et les configurer	Orientar e configurar agentes	Инструкции и настройка агентов	توجيه الوكلاء وضبطهم
+Create worktrees in this project	在本项目创建工作区（Git 工作树）	このプロジェクト内での作業ツリー作成	이 프로젝트에 워크트리 생성	Crear árboles de trabajo en este proyecto	Créer des worktrees dans ce projet	Criar worktrees neste projeto	Создание рабочих деревьев в этом проекте	إنشاء أشجار عمل في هذا المشروع
+Cancel and stop agents	取消任务和停止 Agent	Agent のキャンセルと停止	Agent 취소 및 중지	Cancelar y detener agentes	Annuler et arrêter les agents	Cancelar e parar agentes	Отмена и остановка агентов	إلغاء الوكلاء وإيقافهم
+Create and manage schedules	创建和管理定时任务	スケジュールの作成と管理	일정 생성 및 관리	Crear y gestionar tareas programadas	Créer et gérer les planifications	Criar e gerenciar agendamentos	Создание и управление расписаниями	إنشاء الجداول وإدارتها
+Run workspace scripts	运行工作区脚本	ワークスペースのスクリプト実行	작업 공간 스크립트 실행	Ejecutar scripts del espacio	Exécuter les scripts de l’espace	Executar scripts do espaço	Запуск скриптов рабочей области	تشغيل برامج مساحة العمل النصية
+Create and type into terminals	创建终端并输入命令	端末の作成と入力	터미널 생성 및 입력	Crear terminales y escribir en ellas	Créer des terminaux et y saisir du texte	Criar terminais e digitar neles	Создание терминалов и ввод команд	إنشاء الطرفيات والكتابة فيها
+Always on	始终允许	常に許可	항상 허용	Siempre activo	Toujours activé	Sempre ativo	Всегда включено	مسموح دائمًا
+High risk	高风险	高リスク	고위험	Alto riesgo	Risque élevé	Alto risco	Высокий риск	خطورة عالية
+Wake the Bot for	唤醒 Bot 的通知	Bot を起こす通知	Bot을 깨우는 알림	Despertar al Bot por	Réveiller le Bot pour	Acordar o Bot para	Будить Бота для	إيقاظ Bot من أجل
+Its own work (default)	仅自己的工作（默认）	自分の作業のみ（既定）	자신의 작업만(기본값)	Solo su propio trabajo (predeterminado)	Son propre travail (par défaut)	Apenas o próprio trabalho (padrão)	Только своей работы (по умолчанию)	عمله فقط (افتراضي)
+Everything in this workspace	此 Workspace 中的全部通知	このワークスペースのすべて	이 워크스페이스의 모든 알림	Todo en este espacio de trabajo	Tout cet espace de travail	Tudo neste espaço de trabalho	Всего в этом рабочем пространстве	كل ما في مساحة العمل هذه
+Models	模型	モデル	모델	Modelos	Modèles	Modelos	Модели	النماذج
+Remove connection	移除连接	接続を削除	연결 삭제	Eliminar conexión	Supprimer la connexion	Remover conexão	Удалить подключение	إزالة الاتصال
+Model providers	模型提供方	モデルプロバイダー	모델 공급자	Proveedores de modelos	Fournisseurs de modèles	Provedores de modelos	Поставщики моделей	مزوّدو النماذج
+Provider type	提供方类型	プロバイダーの種類	공급자 유형	Tipo de proveedor	Type de fournisseur	Tipo de provedor	Тип поставщика	نوع المزوّد
+Use a unique provider name.	这个名称已被使用，请换一个。	別のプロバイダー名を使用してください。	다른 공급자 이름을 사용하세요.	Usa otro nombre para el proveedor.	Choisissez un autre nom de fournisseur.	Use outro nome para o provedor.	Это имя поставщика уже занято.	استخدم اسمًا مختلفًا للمزوّد.
+Deployment name	部署名称	デプロイ名	배포 이름	Nombre de implementación	Nom du déploiement	Nome da implantação	Имя развёртывания	اسم النشر
+Edit connection	编辑配置	接続を編集	연결 편집	Editar conexión	Modifier la connexion	Editar conexão	Изменить подключение	تعديل الاتصال
+Add model provider	添加模型提供方	モデル提供元を追加	모델 제공업체 추가	Añadir proveedor de modelos	Ajouter un fournisseur de modèles	Adicionar provedor de modelos	Добавить поставщика моделей	إضافة موفّر نماذج
+Provider name	提供方名称	提供元の名前	제공업체 이름	Nombre del proveedor	Nom du fournisseur	Nome do provedor	Название поставщика	اسم الموفّر
+Fetch models automatically	自动获取模型列表	モデルを自動取得	모델 자동 조회	Obtener modelos automáticamente	Détecter les modèles	Obter modelos automaticamente	Загрузить модели автоматически	جلب النماذج تلقائيًا
+Enter model ID manually	手动填写模型 ID	モデル ID を手動入力	모델 ID 직접 입력	Introducir ID del modelo	Saisir l’ID du modèle	Inserir ID do modelo	Ввести ID модели вручную	إدخال معرّف النموذج يدويًا
+Refresh models	刷新模型列表	モデル一覧を更新	모델 목록 새로고침	Actualizar modelos	Actualiser les modèles	Atualizar modelos	Обновить модели	تحديث النماذج
+The host stores the key in a private, unencrypted file.	密钥以明文保存在主机的私有文件中。	キーはホストの非公開ファイルに平文で保存されます。	키는 호스트의 비공개 파일에 평문으로 저장됩니다.	El host guarda la clave en un archivo privado sin cifrar.	L’hôte garde la clé dans un fichier privé non chiffré.	O host guarda a chave em um arquivo privado sem criptografia.	Ключ хранится на хосте в закрытом файле без шифрования.	يخزّن المضيف المفتاح في ملف خاص غير مشفّر.
+Testing and saving fetch the available models without sending a chat message.	测试连接和保存时会自动获取模型列表，不发送对话消息。	テストと保存時に、メッセージを送信せずにモデル一覧を取得します。	테스트와 저장 시 채팅 메시지를 보내지 않고 모델 목록을 가져옵니다.	Al probar o guardar se obtiene la lista de modelos sin enviar mensajes de chat.	Le test et l’enregistrement récupèrent la liste des modèles sans envoyer de message.	Ao testar ou salvar, a lista de modelos é obtida sem enviar mensagens de chat.	При проверке и сохранении список моделей загружается без отправки сообщений в чат.	يجلب الاختبار والحفظ قائمة النماذج دون إرسال رسالة محادثة.
+Testing a manual model sends a short chat request that may incur a charge.	手动模式下测试连接会发送一条简短的对话请求，可能产生费用。	手動モードのテストは短いチャットリクエストを送信し、料金が発生する場合があります。	수동 모드에서 테스트하면 짧은 채팅 요청이 전송되며 요금이 부과될 수 있습니다.	En modo manual, la prueba envía un mensaje breve que podría tener un coste.	En mode manuel, le test envoie un court message potentiellement payant.	No modo manual, o teste envia uma mensagem curta que pode gerar cobrança.	В ручном режиме тест отправит короткое сообщение, за которое может взиматься плата.	يرسل الاختبار اليدوي رسالة قصيرة قد تترتب عليها رسوم.
+Base URL	接口地址	ベース URL	기본 URL	URL base	URL de base	URL base	Базовый URL	عنوان URL الأساسي
+API key	API 密钥	API キー	API 키	Clave de API	Clé API	Chave de API	Ключ API	مفتاح API
+Test connection	测试连接	接続テスト	연결 테스트	Probar conexión	Tester la connexion	Testar conexão	Проверить подключение	اختبار الاتصال
+Connection successful	连接成功	接続に成功しました	연결 성공	Conexión correcta	Connexion réussie	Conexão bem-sucedida	Подключение успешно	تم الاتصال بنجاح
+Connection failed. Check the URL, model ID and key, or reopen settings.	操作失败，请检查接口地址、模型 ID 和密钥，或重新打开设置。	接続名の重複、URL、モデル ID、キーを確認してください。	중복된 이름, URL, 모델 ID 및 키를 확인하세요.	Comprueba que el nombre sea único y revisa la URL, el modelo y la clave.	Vérifiez que le nom est unique, ainsi que l’URL, le modèle et la clé.	Verifique se o nome é único e confira a URL, o modelo e a chave.	Проверьте уникальность имени, URL, ID модели и ключ.	تحقق من عدم تكرار الاسم ومن العنوان ومعرّف النموذج والمفتاح.
+Sessions using this connection will need another model.	更改或移除此模型提供方后，使用它的会话需要重新选择模型。	この接続を使うセッションには別のモデルが必要です。	이 연결을 사용하는 세션에는 다른 모델이 필요합니다.	Las sesiones que usan esta conexión necesitarán otro modelo.	Les sessions qui utilisent cette connexion devront changer de modèle.	As sessões que usam esta conexão precisarão de outro modelo.	Для сеансов с этим подключением потребуется другая модель.	ستحتاج الجلسات التي تستخدم هذا الاتصال إلى نموذج آخر.
+Host	主机	ホスト	호스트	Host	Hôte	Host	Хост	المضيف
+Project	项目	プロジェクト	프로젝트	Proyecto	Projet	Projeto	Проект	المشروع
+Active	运行中	稼働中	활성	Activo	Actif	Ativo	Активен	نشط
+Paused	已暂停	一時停止中	일시 정지됨	En pausa	En pause	Pausado	Приостановлен	متوقف مؤقتًا
+Group	群组	グループ	그룹	Grupo	Groupe	Grupo	Группа	المجموعة
+Open chat	打开对话	チャットを開く	채팅 열기	Abrir chat	Ouvrir la conversation	Abrir conversa	Открыть чат	فتح المحادثة
+No AIT MCP for guest agents	访客 Agent 无 AIT MCP 权限	ゲストの Agent は AIT MCP 不可	게스트 Agent의 AIT MCP 사용 불가	Sin AIT MCP para agentes invitados	Pas d’AIT MCP pour les agents invités	Sem AIT MCP para agentes visitantes	Гостевым агентам AIT MCP недоступен	لا يتاح AIT MCP لوكلاء الضيوف
+Workspace settings	工作区设置	ワークスペース設定	워크스페이스 설정	Ajustes del espacio de trabajo	Paramètres de l’espace de travail	Configurações do espaço de trabalho	Настройки рабочего пространства	إعدادات مساحة العمل
+Isolation level	隔离级别	分離レベル	격리 수준	Nivel de aislamiento	Niveau d’isolation	Nível de isolamento	Уровень изоляции	مستوى العزل
+Agent file access	Agent 文件写入	エージェントによる書き込み	에이전트 파일 쓰기	Escritura de archivos del agente	Écriture de fichiers par les agents	Gravação de arquivos pelo agente	Запись файлов агентом	كتابة الملفات بواسطة الوكيل
+Worktree	工作树	ワークツリー	워크트리	Árbol de trabajo	Arbre de travail	Árvore de trabalho	Рабочее дерево	شجرة العمل
+Host and agent defaults	遵循主机和 Agent 设置	ホストと Agent の設定に従う	호스트 및 Agent 설정 적용	Según el host y el agente	Selon l’hôte et l’agent	Conforme o host e o agente	По настройкам хоста и агента	إعدادات المضيف والوكيل
+No extra restrictions outside the worktree	工作树外写入不受额外限制	作業ツリー外の書き込み制限なし	워크트리 외부에 추가 제한 없음	Sin límites adicionales fuera del árbol	Aucune limite supplémentaire hors de l’arbre	Sem limites extras fora da árvore	Без дополнительных ограничений вне рабочего дерева	لا قيود إضافية خارج شجرة العمل
+Worktree, permitted Git data, temp files and provider state	工作树、部分 Git 数据、临时目录和服务商状态	作業ツリー、一部の Git データ、一時ファイル、プロバイダー状態	워크트리, 일부 Git 데이터, 임시 파일 및 제공업체 상태	Árbol de trabajo, datos Git permitidos, archivos temporales y estado del proveedor	Arbre de travail, données Git autorisées, fichiers temporaires et état du fournisseur	Árvore de trabalho, dados Git permitidos, arquivos temporários e estado do provedor	Рабочее дерево, разрешённые данные Git, временные файлы и состояние провайдера	شجرة العمل وبيانات Git المسموحة والملفات المؤقتة وحالة المزوّد
+Temp files and provider state only	仅临时目录和服务商状态可写	一時ファイルとプロバイダー状態のみ	임시 파일과 제공업체 상태만 허용	Solo archivos temporales y estado del proveedor	Fichiers temporaires et état du fournisseur uniquement	Apenas arquivos temporários e estado do provedor	Только временные файлы и состояние провайдера	الملفات المؤقتة وحالة المزوّد فقط
+MCP tools	MCP 工具	MCP ツール	MCP 도구	Herramientas MCP	Outils MCP	Ferramentas MCP	Инструменты MCP	أدوات MCP
+This host only	仅限本机	このホストのみ	이 호스트만	Solo este host	Cet hôte uniquement	Apenas este host	Только этот хост	هذا المضيف فقط
+Queries, collaboration and local workspace agent management	查询、协作和本工作区 Agent 管理	照会、共同作業、このワークスペースの Agent 管理	조회, 협업 및 이 작업 공간의 Agent 관리	Consultas, colaboración y gestión de agentes de este espacio	Consultation, collaboration et gestion des agents de cet espace	Consulta, colaboração e gestão de agentes deste espaço	Запросы, совместная работа и управление агентами этой области	الاستعلام والتعاون وإدارة وكلاء مساحة العمل هذه
+Sharing status	分享状态	共有状況	공유 상태	Uso compartido	État du partage	Compartilhamento	Общий доступ	حالة المشاركة
+Share workspace…	分享此工作区…	ワークスペースを共有…	워크스페이스 공유…	Compartir espacio…	Partager l’espace…	Compartilhar espaço…	Поделиться…	مشاركة مساحة العمل…
+Not shared	未分享	未共有	공유 안 함	Sin compartir	Non partagé	Não compartilhado	Нет общего доступа	غير مشتركة
+Direct invitation	个人邀请	直接招待	직접 초대	Invitación directa	Invitation directe	Convite direto	Личное приглашение	دعوة مباشرة
+Can operate	可操作	操作可能	조작 가능	Puede operar	Peut intervenir	Pode operar	Можно управлять	يمكنه التشغيل
+Share rejected	分享被拒绝	共有が拒否されました	공유 거부됨	Solicitud rechazada	Partage refusé	Compartilhamento recusado	Доступ отклонён	رُفضت المشاركة
+Your role · Host owner	你的身份 · 主机所有者	あなたの役割 · ホスト所有者	내 역할 · 호스트 소유자	Tu rol · Propietario del host	Votre rôle · Propriétaire de l’hôte	Sua função · Proprietário do host	Ваша роль · Владелец хоста	دورك · مالك المضيف
+Manage workspace, all agents, terminals and sharing	管理工作区、全部 Agent、终端和分享	ワークスペース、全 Agent、端末、共有の管理	작업 공간, 모든 Agent, 터미널 및 공유 관리	Gestión del espacio, agentes, terminales y uso compartido	Gestion de l’espace, des agents, des terminaux et du partage	Gerenciar o espaço, agentes, terminais e compartilhamento	Управление областью, агентами, терминалами и доступом	إدارة مساحة العمل وكل الوكلاء والطرفيات والمشاركة
+Your role · Guest	你的身份 · 访客	あなたの役割 · ゲスト	내 역할 · 게스트	Tu rol · Invitado	Votre rôle · Invité	Sua função · Convidado	Ваша роль · Гость	دورك · ضيف
+Workspace and project guests	工作区和项目访客	ワークスペースとプロジェクトのゲスト	워크스페이스 및 프로젝트 게스트	Invitados del espacio o proyecto	Invités de l’espace ou du projet	Convidados do espaço ou do projeto	Гости пространства или проекта	ضيوف مساحة العمل والمشروع
+Edit files in scope. Control only agents and terminals created through this share.	可编辑范围内文件，仅可控制通过本次分享创建的 Agent 和终端	範囲内のファイル編集と、この共有で作成した Agent・端末の操作	범위 내 파일 편집 및 이 공유로 만든 Agent와 터미널만 제어	Edición de archivos compartidos. Control solo de agentes y terminales creados con este acceso.	Édition des fichiers partagés. Contrôle des seuls agents et terminaux créés via ce partage.	Editar arquivos no escopo. Controlar apenas agentes e terminais criados por este acesso.	Правка доступных файлов. Управление только агентами и терминалами, созданными через этот доступ.	تحرير الملفات ضمن النطاق والتحكم فقط في الوكلاء والطرفيات المنشأة عبر هذه المشاركة
+Additional project access	项目访客的额外权限	プロジェクトのゲストの追加権限	프로젝트 게스트의 추가 권한	Permisos adicionales del proyecto	Droits supplémentaires sur le projet	Permissões adicionais do projeto	Дополнительные права в проекте	أذونات إضافية لضيوف المشروع
+Create, rename and archive workspaces	可新建、重命名和归档工作区	ワークスペースの作成、名前変更、アーカイブ	작업 공간 생성, 이름 변경 및 보관	Crear, renombrar y archivar espacios	Créer, renommer et archiver des espaces	Criar, renomear e arquivar espaços	Создание, переименование и архивация рабочих областей	إنشاء مساحات العمل وإعادة تسميتها وأرشفتها
+Whole-host guests	整台主机的访客	ホスト全体のゲスト	호스트 전체를 공유받은 게스트	Invitados de todo el host	Invités de l’hôte entier	Convidados do host inteiro	Гости всего хоста	ضيوف المضيف بالكامل
+All workspaces, agents and terminals. Read-only bots and schedules.	可操作全部工作区、Agent 和终端，Bot 和定时任务只读	全ワークスペース・Agent・端末の操作。Bot とスケジュールは閲覧のみ	모든 작업 공간, Agent 및 터미널 제어. Bot과 일정은 읽기 전용	Todos los espacios, agentes y terminales. Bots y tareas programadas de solo lectura.	Tous les espaces, agents et terminaux. Bots et planifications en lecture seule.	Todos os espaços, agentes e terminais. Bots e agendamentos somente leitura.	Все области, агенты и терминалы. Боты и расписания только для чтения.	كل مساحات العمل والوكلاء والطرفيات. الروبوتات والجداول للقراءة فقط
+Standalone terminals	独立终端	独立したターミナル	독립 터미널	Terminales independientes	Terminaux indépendants	Terminais independentes	Отдельные терминалы	الطرفيات المستقلة
+Runs as the host user outside agent isolation	以主机用户身份运行，不受 Agent 隔离限制	ホストユーザーで実行。Agent の隔離対象外	호스트 사용자로 실행. Agent 격리 제외	Usuario del host, sin aislamiento del agente	Compte de l’hôte, hors isolation des agents	Usuário do host, fora do isolamento do agente	От имени пользователя хоста, вне изоляции агента	تعمل بحساب مستخدم المضيف خارج عزل الوكيل

@@ -1,0 +1,17 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Ait GPUI
+Comment=Work with coding agents, files and terminals
+Exec=ait-gpui %U
+TryExec=ait-gpui
+Icon=dev.ait.gpui
+Terminal=false
+StartupWMClass=dev.ait.gpui
+Categories=Development;IDE;
+MimeType=inode/directory;x-scheme-handler/ait-gpui;
+Actions=OpenGL;
+
+[Desktop Action OpenGL]
+Name=Start with OpenGL
+Exec=ait-gpui --opengl
